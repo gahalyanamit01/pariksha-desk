@@ -1,0 +1,2637 @@
+{
+ "reviewed": "2026-12-22",
+ "exams": [
+  {
+   "id": "upsc-cse",
+   "name": "UPSC Civil Services",
+   "full": "Civil Services Examination (IAS, IPS, IFS and allied services)",
+   "by": "UPSC",
+   "site": "https://upsc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Civil services",
+   "who": "Graduates, 21 to 32 years (general)",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Personality test"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims GS I",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science (200 marks, counted)"
+    },
+    {
+     "paper": "Prelims CSAT",
+     "topics": "Reasoning, data interpretation, basic numeracy, comprehension (200 marks, 33% to qualify)"
+    },
+    {
+     "paper": "Mains qualifying",
+     "topics": "One Indian language and English, 300 marks each"
+    },
+    {
+     "paper": "Mains merit",
+     "topics": "Essay; GS I heritage, history, society, geography; GS II governance, constitution, international relations; GS III economy, technology, environment, security; GS IV ethics; one optional subject, two papers. 1,750 marks"
+    },
+    {
+     "paper": "Personality test",
+     "topics": "275 marks"
+    }
+   ],
+   "match": "\\bupsc\\b.*\\b(cse|civil serv|ias|prelims|mains|calendar)|\\bcivil services \\(?(exam|prelim|main)|\\bias (prelims|mains)",
+   "q": "UPSC civil services exam"
+  },
+  {
+   "id": "upsc-nda",
+   "name": "NDA & NA",
+   "full": "National Defence Academy and Naval Academy Examination",
+   "by": "UPSC",
+   "site": "https://upsc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Defence",
+   "who": "Class 12 pass or appearing, unmarried, 16½ to 19½ years",
+   "stages": [
+    "Written exam",
+    "SSB interview",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "Mathematics",
+     "topics": "Algebra, matrices, trigonometry, geometry, calculus, vectors, statistics and probability (300 marks)"
+    },
+    {
+     "paper": "General Ability Test",
+     "topics": "English; physics, chemistry, general science, history, geography, current events (600 marks)"
+    }
+   ],
+   "match": "\\bnda\\b(?!.*\\b(bjp|modi|alliance|seat|mla|cm\\b|bihar))|national defence academy",
+   "q": "UPSC NDA NA exam"
+  },
+  {
+   "id": "upsc-cds",
+   "name": "CDS",
+   "full": "Combined Defence Services Examination",
+   "by": "UPSC",
+   "site": "https://upsc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Defence",
+   "who": "Graduates; engineering degree for the Naval Academy",
+   "stages": [
+    "Written exam",
+    "SSB interview",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "English",
+     "topics": "Comprehension, grammar, vocabulary (100)"
+    },
+    {
+     "paper": "General knowledge",
+     "topics": "Current events, science, history, geography, polity (100)"
+    },
+    {
+     "paper": "Elementary mathematics",
+     "topics": "Arithmetic, algebra, trigonometry, geometry, mensuration, statistics (100; not for OTA)"
+    }
+   ],
+   "match": "\\bcds\\b|combined defence services",
+   "q": "UPSC CDS exam"
+  },
+  {
+   "id": "upsc-capf",
+   "name": "CAPF AC",
+   "full": "Central Armed Police Forces (Assistant Commandants)",
+   "by": "UPSC",
+   "site": "https://upsc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Defence",
+   "who": "Graduates, 20 to 25 years",
+   "stages": [
+    "Written exam",
+    "Physical and medical",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Paper I",
+     "topics": "General ability and intelligence: reasoning, science, current events, polity, economy, history, geography (250)"
+    },
+    {
+     "paper": "Paper II",
+     "topics": "Essay, precis and comprehension (200)"
+    }
+   ],
+   "match": "\\bcapf\\b|central armed police forces \\(ac",
+   "q": "UPSC CAPF assistant commandant exam"
+  },
+  {
+   "id": "upsc-ese",
+   "name": "ESE / IES",
+   "full": "Engineering Services Examination",
+   "by": "UPSC",
+   "site": "https://upsc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Engineering",
+   "who": "Engineering graduates, 21 to 30 years",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Personality test"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "General studies and engineering aptitude; one engineering discipline"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Two conventional papers in civil, mechanical, electrical, or electronics and telecommunication"
+    }
+   ],
+   "match": "\\bupsc ese\\b|\\bengineering services exam|\\bies \\d{4}",
+   "q": "UPSC engineering services exam"
+  },
+  {
+   "id": "afcat",
+   "name": "AFCAT",
+   "full": "Air Force Common Admission Test",
+   "by": "Indian Air Force",
+   "site": "https://afcat.cdac.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Defence",
+   "who": "Graduates; age depends on branch",
+   "stages": [
+    "Online test",
+    "AFSB interview",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "AFCAT",
+     "topics": "General awareness; verbal ability in English; numerical ability; reasoning and military aptitude"
+    }
+   ],
+   "match": "\\bafcat\\b",
+   "q": "AFCAT exam"
+  },
+  {
+   "id": "agniveer",
+   "name": "Agniveer",
+   "full": "Agnipath recruitment: Army, Navy, Air Force",
+   "by": "Armed forces",
+   "site": "https://www.joinindianarmy.nic.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Defence",
+   "who": "Class 8, 10 or 12 pass, depending on trade",
+   "stages": [
+    "Online test",
+    "Physical test",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "Common entrance",
+     "topics": "General knowledge, general science, mathematics, reasoning; English and physics for technical and Air Force science entries"
+    }
+   ],
+   "match": "\\bagniveer|\\bagnipath",
+   "q": "Agniveer recruitment result admit card"
+  },
+  {
+   "id": "ssc-cgl",
+   "name": "SSC CGL",
+   "full": "Combined Graduate Level Examination",
+   "by": "SSC",
+   "site": "https://ssc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "SSC",
+   "who": "Graduates, 18 to 32 years depending on post",
+   "stages": [
+    "Tier I",
+    "Tier II",
+    "Document verification"
+   ],
+   "syllabus": [
+    {
+     "paper": "Tier I (qualifying)",
+     "topics": "General intelligence and reasoning; general awareness; quantitative aptitude; English comprehension"
+    },
+    {
+     "paper": "Tier II Paper I",
+     "topics": "Mathematical abilities; reasoning; English; general awareness; computer knowledge; data entry speed test"
+    },
+    {
+     "paper": "Tier II Paper II",
+     "topics": "Statistics, for Junior Statistical Officer and Statistical Investigator posts"
+    }
+   ],
+   "match": "^(?!.*\\b(ossc|osssc|jssc|bssc|hssc|dsssb)\\b).*(\\bcgl\\b|combined graduate level)",
+   "q": "SSC CGL"
+  },
+  {
+   "id": "ssc-chsl",
+   "name": "SSC CHSL",
+   "full": "Combined Higher Secondary Level Examination",
+   "by": "SSC",
+   "site": "https://ssc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "SSC",
+   "who": "Class 12 pass, 18 to 27 years",
+   "stages": [
+    "Tier I",
+    "Tier II with skill test",
+    "Document verification"
+   ],
+   "syllabus": [
+    {
+     "paper": "Tier I",
+     "topics": "English; general intelligence; quantitative aptitude; general awareness"
+    },
+    {
+     "paper": "Tier II",
+     "topics": "Mathematics and reasoning; English and general awareness; computer knowledge; typing or data entry test"
+    }
+   ],
+   "match": "^(?!.*\\b(ossc|osssc|jssc|bssc|hssc|dsssb)\\b).*(\\bchsl\\b|combined higher secondary)",
+   "q": "SSC CHSL"
+  },
+  {
+   "id": "ssc-mts",
+   "name": "SSC MTS & Havaldar",
+   "full": "Multi Tasking (Non-Technical) Staff and Havaldar",
+   "by": "SSC",
+   "site": "https://ssc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "SSC",
+   "who": "Class 10 pass",
+   "stages": [
+    "Computer-based exam",
+    "Physical test (Havaldar)",
+    "Document verification"
+   ],
+   "syllabus": [
+    {
+     "paper": "Session I (qualifying)",
+     "topics": "Numerical ability; reasoning and problem solving"
+    },
+    {
+     "paper": "Session II",
+     "topics": "General awareness; English comprehension"
+    }
+   ],
+   "match": "\\bssc mts\\b|\\bssc\\b.*multi.?tasking|\\bmts\\b.*\\bhavaldar",
+   "q": "SSC MTS Havaldar"
+  },
+  {
+   "id": "ssc-gd",
+   "name": "SSC GD Constable",
+   "full": "Constable (GD) in CAPFs, SSF and Assam Rifles",
+   "by": "SSC",
+   "site": "https://ssc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Police",
+   "who": "Class 10 pass, 18 to 23 years",
+   "stages": [
+    "Computer-based exam",
+    "PET and PST",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "Computer-based exam",
+     "topics": "Reasoning; general knowledge and awareness; elementary mathematics; English or Hindi"
+    }
+   ],
+   "match": "\\bssc gd\\b|\\bgd constable",
+   "q": "SSC GD constable"
+  },
+  {
+   "id": "ssc-cpo",
+   "name": "SSC CPO",
+   "full": "Sub-Inspector in Delhi Police and CAPFs",
+   "by": "SSC",
+   "site": "https://ssc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Police",
+   "who": "Graduates, 20 to 25 years",
+   "stages": [
+    "Paper I",
+    "PET and PST",
+    "Paper II",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "Paper I",
+     "topics": "Reasoning; general knowledge; quantitative aptitude; English"
+    },
+    {
+     "paper": "Paper II",
+     "topics": "English language and comprehension"
+    }
+   ],
+   "match": "\\bssc cpo\\b|\\bcpo si\\b",
+   "q": "SSC CPO sub inspector"
+  },
+  {
+   "id": "ssc-je",
+   "name": "SSC JE",
+   "full": "Junior Engineer (Civil, Mechanical, Electrical)",
+   "by": "SSC",
+   "site": "https://ssc.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Engineering",
+   "who": "Engineering diploma or degree",
+   "stages": [
+    "Paper I",
+    "Paper II",
+    "Document verification"
+   ],
+   "syllabus": [
+    {
+     "paper": "Paper I",
+     "topics": "Reasoning; general awareness; the chosen engineering branch"
+    },
+    {
+     "paper": "Paper II",
+     "topics": "The chosen engineering branch in depth"
+    }
+   ],
+   "match": "\\bssc je\\b|\\bssc\\b.*junior engineer",
+   "q": "SSC JE junior engineer"
+  },
+  {
+   "id": "rrb-ntpc",
+   "name": "RRB NTPC",
+   "full": "Non-Technical Popular Categories (graduate and undergraduate)",
+   "by": "Railway Recruitment Boards",
+   "site": "https://www.rrbcdg.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Railways",
+   "who": "Class 12 pass or graduates, depending on post",
+   "stages": [
+    "CBT 1",
+    "CBT 2",
+    "Typing or aptitude test",
+    "Document verification"
+   ],
+   "syllabus": [
+    {
+     "paper": "CBT 1",
+     "topics": "General awareness 40; mathematics 30; reasoning 30. 100 questions in 90 minutes"
+    },
+    {
+     "paper": "CBT 2",
+     "topics": "General awareness 50; mathematics 35; reasoning 35. 120 questions in 90 minutes"
+    }
+   ],
+   "match": "\\bntpc\\b.*\\b(rrb|railway|cbt|exam|result|admit|answer)|\\brrb\\b.*\\bntpc",
+   "q": "RRB NTPC"
+  },
+  {
+   "id": "rrb-group-d",
+   "name": "RRB Group D",
+   "full": "Level 1 posts",
+   "by": "Railway Recruitment Boards",
+   "site": "https://www.rrbcdg.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Railways",
+   "who": "Class 10 pass or ITI",
+   "stages": [
+    "CBT",
+    "Physical efficiency test",
+    "Document verification and medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "CBT",
+     "topics": "General science 25; mathematics 25; reasoning 30; general awareness and current affairs 20. 90 minutes"
+    }
+   ],
+   "match": "\\b(rrb|railway|rrc)\\b.*\\b(group d|level.?1)\\b|\\bgroup d\\b.*\\b(rrb|railway)",
+   "q": "RRB Group D"
+  },
+  {
+   "id": "rrb-alp",
+   "name": "RRB ALP",
+   "full": "Assistant Loco Pilot",
+   "by": "Railway Recruitment Boards",
+   "site": "https://www.rrbcdg.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Railways",
+   "who": "Class 10 with ITI, or engineering diploma or degree",
+   "stages": [
+    "CBT 1",
+    "CBT 2",
+    "Aptitude test",
+    "Document verification"
+   ],
+   "syllabus": [
+    {
+     "paper": "CBT 1",
+     "topics": "Mathematics; reasoning; general science; general awareness"
+    },
+    {
+     "paper": "CBT 2 Part A",
+     "topics": "Mathematics; reasoning; basic science and engineering"
+    },
+    {
+     "paper": "CBT 2 Part B",
+     "topics": "Trade syllabus, qualifying"
+    }
+   ],
+   "match": "\\b(rrb|railway)\\b.*\\b(alp|loco pilot)\\b",
+   "q": "RRB ALP assistant loco pilot"
+  },
+  {
+   "id": "rrb-je",
+   "name": "RRB JE",
+   "full": "Junior Engineer",
+   "by": "Railway Recruitment Boards",
+   "site": "https://www.rrbcdg.gov.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Railways",
+   "who": "Engineering diploma or degree",
+   "stages": [
+    "CBT 1",
+    "CBT 2",
+    "Document verification"
+   ],
+   "syllabus": [
+    {
+     "paper": "CBT 1",
+     "topics": "Mathematics; reasoning; general awareness; general science"
+    },
+    {
+     "paper": "CBT 2",
+     "topics": "General awareness; physics and chemistry; computers; environment; technical abilities"
+    }
+   ],
+   "match": "\\b(rrb|railway)\\b.*\\b(je|junior engineer)\\b",
+   "q": "RRB JE junior engineer"
+  },
+  {
+   "id": "ibps-po",
+   "name": "IBPS PO",
+   "full": "Probationary Officers / Management Trainees",
+   "by": "IBPS",
+   "site": "https://www.ibps.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates, 20 to 30 years",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "English language; quantitative aptitude or numerical ability; reasoning ability"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Reasoning and computer aptitude; general, economy and banking awareness; English; data analysis; descriptive writing"
+    }
+   ],
+   "match": "\\bibps po\\b|\\bibps\\b.*\\b(po/mt|probationary officer)",
+   "q": "IBPS PO"
+  },
+  {
+   "id": "ibps-clerk",
+   "name": "IBPS Clerk",
+   "full": "Customer Service Associates",
+   "by": "IBPS",
+   "site": "https://www.ibps.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates, 20 to 28 years",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Language test"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "English language; quantitative aptitude or numerical ability; reasoning ability"
+    },
+    {
+     "paper": "Mains",
+     "topics": "General and financial awareness; English; reasoning; quantitative aptitude"
+    }
+   ],
+   "match": "\\bibps (clerk|csa)\\b|\\bibps\\b.*customer service associate",
+   "q": "IBPS Clerk"
+  },
+  {
+   "id": "ibps-rrb",
+   "name": "IBPS RRB",
+   "full": "Regional Rural Bank Officers and Office Assistants",
+   "by": "IBPS",
+   "site": "https://www.ibps.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates; age depends on scale",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview (officers)"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Reasoning; numerical ability or quantitative aptitude"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Reasoning; computer knowledge; general awareness; English or Hindi; quantitative aptitude"
+    }
+   ],
+   "match": "\\bibps rrb\\b|\\bibps\\b.*regional rural bank",
+   "q": "IBPS RRB"
+  },
+  {
+   "id": "sbi-po",
+   "name": "SBI PO",
+   "full": "Probationary Officers",
+   "by": "State Bank of India",
+   "site": "https://sbi.bank.in/web/careers",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates, 21 to 30 years",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Psychometric test, group exercise, interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "English language; quantitative aptitude or numerical ability; reasoning ability"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Reasoning and computer aptitude; data analysis; general, economy and banking awareness; English; descriptive test"
+    }
+   ],
+   "match": "\\bsbi po\\b",
+   "q": "SBI PO"
+  },
+  {
+   "id": "sbi-clerk",
+   "name": "SBI Clerk",
+   "full": "Junior Associates (Customer Support and Sales)",
+   "by": "State Bank of India",
+   "site": "https://sbi.bank.in/web/careers",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates, 20 to 28 years",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Language test"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "English language; quantitative aptitude or numerical ability; reasoning ability"
+    },
+    {
+     "paper": "Mains",
+     "topics": "General and financial awareness; English; quantitative aptitude; reasoning and computer aptitude"
+    }
+   ],
+   "match": "\\bsbi (clerk|junior associate|ja)\\b",
+   "q": "SBI Clerk"
+  },
+  {
+   "id": "rbi-grade-b",
+   "name": "RBI Grade A & B",
+   "full": "Officers in Grade A and Grade B",
+   "by": "Reserve Bank of India",
+   "site": "https://opportunities.rbi.org.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates with the notified marks, 21 to 30 years",
+   "stages": [
+    "Phase I",
+    "Phase II",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Phase I",
+     "topics": "General awareness; English; quantitative aptitude; reasoning"
+    },
+    {
+     "paper": "Phase II (Grade B General)",
+     "topics": "Economic and social issues; English writing; finance and management. Grade A papers depend on the stream"
+    }
+   ],
+   "match": "\\brbi grade.?[ab]\\b",
+   "q": "RBI Grade A Grade B officer"
+  },
+  {
+   "id": "rbi-assistant",
+   "name": "RBI Assistant",
+   "full": "Assistant",
+   "by": "Reserve Bank of India",
+   "site": "https://opportunities.rbi.org.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates, 20 to 28 years",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Language test"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "English language; quantitative aptitude or numerical ability; reasoning ability"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Reasoning; English; numerical ability; general awareness; computer knowledge"
+    }
+   ],
+   "match": "\\brbi assistant\\b",
+   "q": "RBI Assistant exam"
+  },
+  {
+   "id": "lic-aao",
+   "name": "LIC AAO",
+   "full": "Assistant Administrative Officer",
+   "by": "Life Insurance Corporation",
+   "site": "https://licindia.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Banking",
+   "who": "Graduates, 21 to 30 years",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Reasoning; quantitative aptitude; English (qualifying)"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Reasoning; general knowledge; professional knowledge; insurance awareness; descriptive English"
+    }
+   ],
+   "match": "\\blic (aao|ado|hfl)\\b",
+   "q": "LIC AAO exam"
+  },
+  {
+   "id": "jee-main",
+   "name": "JEE Main",
+   "full": "Joint Entrance Examination (Main)",
+   "by": "NTA",
+   "site": "https://jeemain.nta.nic.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Engineering",
+   "who": "Class 12 with physics, chemistry and mathematics",
+   "stages": [
+    "Session 1",
+    "Session 2",
+    "JoSAA or CSAB counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Mathematics",
+     "topics": "Sets, complex numbers, matrices, calculus, coordinate geometry, vectors, probability"
+    },
+    {
+     "paper": "Physics",
+     "topics": "Mechanics, thermodynamics, electrodynamics, optics, modern physics, experimental skills"
+    },
+    {
+     "paper": "Chemistry",
+     "topics": "Physical, inorganic and organic chemistry"
+    },
+    {
+     "paper": "Pattern",
+     "topics": "75 questions, 300 marks, 3 hours; one mark deducted for a wrong answer"
+    }
+   ],
+   "match": "\\bjee.?main",
+   "q": "JEE Main"
+  },
+  {
+   "id": "jee-advanced",
+   "name": "JEE Advanced",
+   "full": "Entrance to the IITs",
+   "by": "IITs",
+   "site": "https://jeeadv.ac.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Engineering",
+   "who": "Top candidates of JEE Main",
+   "stages": [
+    "JEE Main",
+    "Paper 1 and Paper 2",
+    "JoSAA counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Both papers",
+     "topics": "Physics, chemistry and mathematics. Both papers are compulsory, 3 hours each"
+    }
+   ],
+   "match": "\\bjee.?adv",
+   "q": "JEE Advanced"
+  },
+  {
+   "id": "gate",
+   "name": "GATE",
+   "full": "Graduate Aptitude Test in Engineering",
+   "by": "IISc and IITs",
+   "site": "https://gate2027.iitm.ac.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Engineering",
+   "who": "Third year or higher of a degree in engineering, science, commerce or arts",
+   "stages": [
+    "Single computer-based test",
+    "Score card",
+    "COAP, CCMT or PSU selection"
+   ],
+   "syllabus": [
+    {
+     "paper": "General aptitude",
+     "topics": "Verbal, quantitative, analytical and spatial aptitude (15 marks)"
+    },
+    {
+     "paper": "Subject paper",
+     "topics": "Chosen from about 30 papers, with engineering mathematics where listed (85 marks)"
+    }
+   ],
+   "match": "\\bgate (20\\d\\d|exam|result|admit|score|answer|registration|cut)",
+   "q": "GATE 2027 exam IIT"
+  },
+  {
+   "id": "neet-ug",
+   "name": "NEET UG",
+   "full": "National Eligibility cum Entrance Test (UG)",
+   "by": "NTA",
+   "site": "https://neet.nta.nic.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Medical",
+   "who": "Class 12 with physics, chemistry and biology, 17 years or older",
+   "stages": [
+    "Single test",
+    "MCC and state counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Physics",
+     "topics": "Mechanics, thermodynamics, electrodynamics, optics, modern physics"
+    },
+    {
+     "paper": "Chemistry",
+     "topics": "Physical, inorganic and organic chemistry"
+    },
+    {
+     "paper": "Biology",
+     "topics": "Diversity, structure, physiology, genetics and evolution, ecology, biotechnology"
+    },
+    {
+     "paper": "Marks",
+     "topics": "720 marks: physics 180, chemistry 180, biology 360"
+    }
+   ],
+   "match": "\\bneet\\b(?!.?(pg|mds|ss)\\b)",
+   "q": "NEET UG"
+  },
+  {
+   "id": "neet-pg",
+   "name": "NEET PG",
+   "full": "Entrance to MD, MS and PG diploma courses",
+   "by": "NBEMS",
+   "site": "https://natboard.edu.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Medical",
+   "who": "MBBS with completed internship",
+   "stages": [
+    "Single test",
+    "MCC and state counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Paper",
+     "topics": "Pre-clinical, para-clinical and clinical subjects of the MBBS curriculum"
+    }
+   ],
+   "match": "\\bneet.?pg\\b",
+   "q": "NEET PG"
+  },
+  {
+   "id": "cuet-ug",
+   "name": "CUET UG",
+   "full": "Common University Entrance Test (UG)",
+   "by": "NTA",
+   "site": "https://cuet.nta.nic.in",
+   "scope": "central",
+   "state": null,
+   "cat": "University",
+   "who": "Class 12 pass or appearing",
+   "stages": [
+    "Computer-based test",
+    "Score card",
+    "University counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Languages",
+     "topics": "Reading comprehension, literary aptitude, vocabulary"
+    },
+    {
+     "paper": "Domain subjects",
+     "topics": "Class 12 NCERT syllabus of the chosen subjects"
+    },
+    {
+     "paper": "General aptitude test",
+     "topics": "General knowledge, current affairs, numerical ability, reasoning"
+    }
+   ],
+   "match": "\\bcuet\\b(?!.?\\(?pg)",
+   "q": "CUET UG"
+  },
+  {
+   "id": "cuet-pg",
+   "name": "CUET PG",
+   "full": "Common University Entrance Test (PG)",
+   "by": "NTA",
+   "site": "https://exams.nta.nic.in/cuet-pg",
+   "scope": "central",
+   "state": null,
+   "cat": "University",
+   "who": "Graduates or final-year students",
+   "stages": [
+    "Computer-based test",
+    "Score card",
+    "University counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Paper",
+     "topics": "Questions from the chosen subject, as listed in the NTA syllabus for each paper code"
+    }
+   ],
+   "match": "\\bcuet.?\\(?pg",
+   "q": "CUET PG"
+  },
+  {
+   "id": "ugc-net",
+   "name": "UGC NET",
+   "full": "National Eligibility Test: JRF, Assistant Professor, PhD admission",
+   "by": "NTA",
+   "site": "https://ugcnet.nta.nic.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Teaching",
+   "who": "Postgraduates; four-year degree holders as notified",
+   "stages": [
+    "Paper 1 and Paper 2 in one sitting",
+    "Score card and e-certificate"
+   ],
+   "syllabus": [
+    {
+     "paper": "Paper 1",
+     "topics": "Teaching and research aptitude, comprehension, reasoning, data interpretation, ICT, environment, higher education (100)"
+    },
+    {
+     "paper": "Paper 2",
+     "topics": "The chosen subject (200)"
+    }
+   ],
+   "match": "\\bugc.?net\\b",
+   "q": "UGC NET"
+  },
+  {
+   "id": "csir-net",
+   "name": "CSIR NET",
+   "full": "Joint CSIR-UGC NET for science subjects",
+   "by": "NTA",
+   "site": "https://csirnet.nta.nic.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Teaching",
+   "who": "MSc or equivalent",
+   "stages": [
+    "Single computer-based test",
+    "Score card"
+   ],
+   "syllabus": [
+    {
+     "paper": "Part A",
+     "topics": "General aptitude"
+    },
+    {
+     "paper": "Parts B and C",
+     "topics": "Chemical, earth, life, mathematical or physical sciences"
+    }
+   ],
+   "match": "\\bcsir.?(ugc.?)?net\\b",
+   "q": "CSIR NET"
+  },
+  {
+   "id": "ctet",
+   "name": "CTET",
+   "full": "Central Teacher Eligibility Test",
+   "by": "CBSE",
+   "site": "https://ctet.nic.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Teaching",
+   "who": "DElEd or BEd as notified",
+   "stages": [
+    "Paper I (Classes 1 to 5)",
+    "Paper II (Classes 6 to 8)",
+    "Certificate"
+   ],
+   "syllabus": [
+    {
+     "paper": "Paper I",
+     "topics": "Child development and pedagogy; language I and II; mathematics; environmental studies"
+    },
+    {
+     "paper": "Paper II",
+     "topics": "Child development and pedagogy; language I and II; mathematics and science, or social studies"
+    },
+    {
+     "paper": "Marks",
+     "topics": "150 per paper, no negative marking"
+    }
+   ],
+   "match": "\\bctet\\b",
+   "q": "CTET"
+  },
+  {
+   "id": "cat",
+   "name": "CAT",
+   "full": "Common Admission Test for IIMs and other B-schools",
+   "by": "IIMs",
+   "site": "https://iimcat.ac.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Management",
+   "who": "Graduates or final-year students",
+   "stages": [
+    "Computer-based test",
+    "Score card",
+    "Written ability test and interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "VARC",
+     "topics": "Reading comprehension and verbal ability"
+    },
+    {
+     "paper": "DILR",
+     "topics": "Data interpretation and logical reasoning"
+    },
+    {
+     "paper": "QA",
+     "topics": "Arithmetic, algebra, geometry, number system, modern maths"
+    }
+   ],
+   "match": "\\bcat (20\\d\\d|exam|result|score|percentile|answer)|\\biim cat\\b",
+   "q": "CAT 2026 IIM exam result"
+  },
+  {
+   "id": "clat",
+   "name": "CLAT",
+   "full": "Common Law Admission Test",
+   "by": "Consortium of NLUs",
+   "site": "https://consortiumofnlus.ac.in",
+   "scope": "central",
+   "state": null,
+   "cat": "Law",
+   "who": "Class 12 for UG; LLB for PG",
+   "stages": [
+    "Single test",
+    "Score card",
+    "NLU counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "CLAT UG",
+     "topics": "English; current affairs and general knowledge; legal reasoning; logical reasoning; quantitative techniques"
+    },
+    {
+     "paper": "CLAT PG",
+     "topics": "Constitutional law and other LLB subjects"
+    }
+   ],
+   "match": "\\bclat\\b",
+   "q": "CLAT exam NLU"
+  },
+  {
+   "id": "uppsc-pcs",
+   "name": "UPPSC PCS",
+   "full": "Combined State / Upper Subordinate Services",
+   "by": "UPPSC",
+   "site": "https://uppsc.up.nic.in",
+   "scope": "state",
+   "state": "Uttar Pradesh",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims GS I",
+     "topics": "General studies (200 marks, counted)"
+    },
+    {
+     "paper": "Prelims CSAT",
+     "topics": "Reasoning, data interpretation, basic numeracy, comprehension; Hindi and English (33% to qualify)"
+    },
+    {
+     "paper": "Mains",
+     "topics": "General Hindi; essay; general studies I to VI, of which V and VI cover Uttar Pradesh. Optional subjects have been dropped"
+    }
+   ],
+   "match": "\\buppsc\\b",
+   "q": "UPPSC PCS"
+  },
+  {
+   "id": "bpsc-cce",
+   "name": "BPSC CCE",
+   "full": "Integrated Combined Competitive Examination",
+   "by": "BPSC",
+   "site": "https://bpsc.bihar.gov.in",
+   "scope": "state",
+   "state": "Bihar",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "General studies, 150 questions, with Bihar history, geography and economy"
+    },
+    {
+     "paper": "Mains",
+     "topics": "General Hindi (qualifying); general studies I and II; essay; optional paper (qualifying)"
+    }
+   ],
+   "match": "\\bbpsc\\b",
+   "q": "BPSC"
+  },
+  {
+   "id": "mpsc-rajyaseva",
+   "name": "MPSC Rajyaseva",
+   "full": "Maharashtra Civil Services Combined Examination",
+   "by": "MPSC",
+   "site": "https://mpsc.gov.in",
+   "scope": "state",
+   "state": "Maharashtra",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science; CSAT (qualifying)"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive: Marathi and English (qualifying), essay, general studies. MPSC has announced changes from 2027, including removal of the optional subject; read the current scheme"
+    }
+   ],
+   "match": "\\bmpsc\\b(?!.*\\b(meghalaya|mizoram|manipur))",
+   "q": "MPSC exam"
+  },
+  {
+   "id": "rpsc-ras",
+   "name": "RPSC RAS",
+   "full": "Rajasthan State and Subordinate Services",
+   "by": "RPSC",
+   "site": "https://rpsc.rajasthan.gov.in",
+   "scope": "state",
+   "state": "Rajasthan",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "General knowledge and general science, 200 marks, with Rajasthan history, culture, geography, polity and economy"
+    },
+    {
+     "paper": "Mains",
+     "topics": "General studies I to III; general Hindi and general English. 200 marks each"
+    }
+   ],
+   "match": "\\brpsc\\b",
+   "q": "RPSC RAS"
+  },
+  {
+   "id": "mppsc-sse",
+   "name": "MPPSC State Service",
+   "full": "State Service Examination",
+   "by": "MPPSC",
+   "site": "https://mppsc.mp.gov.in",
+   "scope": "state",
+   "state": "Madhya Pradesh",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Madhya Pradesh topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Madhya Pradesh history, geography and administration"
+    }
+   ],
+   "match": "\\bmppsc\\b",
+   "q": "MPPSC"
+  },
+  {
+   "id": "tnpsc-group-1",
+   "name": "TNPSC Group 1",
+   "full": "Combined Civil Services Examination I",
+   "by": "TNPSC",
+   "site": "https://tnpsc.gov.in",
+   "scope": "state",
+   "state": "Tamil Nadu",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Tamil Nadu topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Tamil Nadu history, geography and administration"
+    }
+   ],
+   "match": "\\btnpsc\\b(?!.*group.?(2|4|ii|iv))",
+   "q": "TNPSC Group 1"
+  },
+  {
+   "id": "tnpsc-group-2",
+   "name": "TNPSC Group 2 & 2A",
+   "full": "Combined Civil Services Examination II",
+   "by": "TNPSC",
+   "site": "https://tnpsc.gov.in",
+   "scope": "state",
+   "state": "Tamil Nadu",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "General studies; aptitude and mental ability; general Tamil or general English"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Tamil eligibility test; general studies, with Tamil Nadu heritage and administration"
+    }
+   ],
+   "match": "\\btnpsc\\b.*group.?(2|ii\\b)",
+   "q": "TNPSC Group 2"
+  },
+  {
+   "id": "tnpsc-group-4",
+   "name": "TNPSC Group 4",
+   "full": "Combined Civil Services Examination IV (incl. VAO)",
+   "by": "TNPSC",
+   "site": "https://tnpsc.gov.in",
+   "scope": "state",
+   "state": "Tamil Nadu",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Single written exam",
+    "Certificate verification",
+    "Counselling"
+   ],
+   "syllabus": [
+    {
+     "paper": "Single paper",
+     "topics": "Tamil eligibility and scoring test; general studies; aptitude and mental ability. Class 10 standard"
+    }
+   ],
+   "match": "\\btnpsc\\b.*group.?(4|iv\\b)",
+   "q": "TNPSC Group 4"
+  },
+  {
+   "id": "appsc-group-1",
+   "name": "APPSC Groups",
+   "full": "Group 1 and Group 2 Services",
+   "by": "APPSC",
+   "site": "https://psc.ap.gov.in",
+   "scope": "state",
+   "state": "Andhra Pradesh",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Andhra Pradesh topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Andhra Pradesh history, geography and administration"
+    }
+   ],
+   "match": "\\bappsc\\b(?!.*arunachal)",
+   "q": "APPSC Group 1 Group 2"
+  },
+  {
+   "id": "tgpsc-group-1",
+   "name": "TGPSC Groups",
+   "full": "Group 1, 2 and 3 Services",
+   "by": "TGPSC",
+   "site": "https://www.tgpsc.gov.in",
+   "scope": "state",
+   "state": "Telangana",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Telangana topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Telangana history, geography and administration"
+    }
+   ],
+   "match": "\\bt[gs]psc\\b",
+   "q": "TGPSC Group 1 Group 2"
+  },
+  {
+   "id": "kpsc-kas",
+   "name": "KPSC KAS",
+   "full": "Gazetted Probationers (Group A and B)",
+   "by": "KPSC",
+   "site": "https://kpsc.kar.nic.in",
+   "scope": "state",
+   "state": "Karnataka",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Karnataka topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Karnataka history, geography and administration"
+    }
+   ],
+   "match": "\\bkpsc\\b(?!.*kerala)",
+   "q": "KPSC KAS Karnataka"
+  },
+  {
+   "id": "kerala-psc",
+   "name": "Kerala PSC",
+   "full": "KAS, LDC, LGS and other examinations",
+   "by": "Kerala PSC",
+   "site": "https://www.keralapsc.gov.in",
+   "scope": "state",
+   "state": "Kerala",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Preliminary",
+    "Main exam",
+    "Rank list",
+    "Advice"
+   ],
+   "syllabus": [
+    {
+     "paper": "Common preliminary",
+     "topics": "General knowledge, Kerala renaissance and geography, current affairs, basic mathematics, mental ability"
+    },
+    {
+     "paper": "Main stage",
+     "topics": "Set by post; Malayalam or Kannada/Tamil and English are included for most ministerial posts"
+    }
+   ],
+   "match": "\\bkerala psc\\b",
+   "q": "Kerala PSC exam"
+  },
+  {
+   "id": "opsc-ocs",
+   "name": "OPSC OCS",
+   "full": "Odisha Civil Services Examination",
+   "by": "OPSC",
+   "site": "https://www.opsc.gov.in",
+   "scope": "state",
+   "state": "Odisha",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Odisha topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Odisha history, geography and administration"
+    }
+   ],
+   "match": "\\bopsc\\b",
+   "q": "OPSC OCS Odisha"
+  },
+  {
+   "id": "wbpsc-wbcs",
+   "name": "WBCS",
+   "full": "West Bengal Civil Service (Executive) etc.",
+   "by": "WBPSC",
+   "site": "https://psc.wb.gov.in",
+   "scope": "state",
+   "state": "West Bengal",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with West Bengal topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with West Bengal history, geography and administration"
+    }
+   ],
+   "match": "\\bwbcs\\b|\\bwbpsc\\b",
+   "q": "WBPSC WBCS"
+  },
+  {
+   "id": "gpsc-class-1-2",
+   "name": "GPSC Class 1 & 2",
+   "full": "Gujarat Administrative and Civil Services",
+   "by": "GPSC",
+   "site": "https://gpsc.gujarat.gov.in",
+   "scope": "state",
+   "state": "Gujarat",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Gujarat topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Gujarat history, geography and administration"
+    }
+   ],
+   "match": "\\bgpsc\\b(?!.*goa)",
+   "q": "GPSC Gujarat class 1 2"
+  },
+  {
+   "id": "hpsc-hcs",
+   "name": "HPSC HCS",
+   "full": "Haryana Civil Services and Allied Services",
+   "by": "HPSC",
+   "site": "https://hpsc.gov.in",
+   "scope": "state",
+   "state": "Haryana",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Haryana topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Haryana history, geography and administration"
+    }
+   ],
+   "match": "\\bhpsc\\b",
+   "q": "HPSC HCS Haryana"
+  },
+  {
+   "id": "ppsc-pcs",
+   "name": "PPSC PCS",
+   "full": "Punjab State Civil Services Combined Exam",
+   "by": "PPSC",
+   "site": "https://ppsc.gov.in",
+   "scope": "state",
+   "state": "Punjab",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Punjab topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Punjab history, geography and administration"
+    }
+   ],
+   "match": "\\bppsc\\b(?!.*(pakistan|lahore))",
+   "q": "PPSC PCS Punjab"
+  },
+  {
+   "id": "jpsc-cce",
+   "name": "JPSC Civil Services",
+   "full": "Combined Civil Services Examination",
+   "by": "JPSC",
+   "site": "https://www.jpsc.gov.in",
+   "scope": "state",
+   "state": "Jharkhand",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Jharkhand topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Jharkhand history, geography and administration"
+    }
+   ],
+   "match": "\\bjpsc\\b",
+   "q": "JPSC civil services Jharkhand"
+  },
+  {
+   "id": "cgpsc-sse",
+   "name": "CGPSC State Service",
+   "full": "State Service Examination",
+   "by": "CGPSC",
+   "site": "https://psc.cg.gov.in",
+   "scope": "state",
+   "state": "Chhattisgarh",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Chhattisgarh topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Chhattisgarh history, geography and administration"
+    }
+   ],
+   "match": "\\bcgpsc\\b",
+   "q": "CGPSC"
+  },
+  {
+   "id": "ukpsc-pcs",
+   "name": "UKPSC PCS",
+   "full": "Combined State Civil / Upper Subordinate Services",
+   "by": "UKPSC",
+   "site": "https://psc.uk.gov.in",
+   "scope": "state",
+   "state": "Uttarakhand",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Uttarakhand topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Uttarakhand history, geography and administration"
+    }
+   ],
+   "match": "\\bukpsc\\b",
+   "q": "UKPSC PCS"
+  },
+  {
+   "id": "apsc-cce",
+   "name": "APSC CCE",
+   "full": "Combined Competitive Examination",
+   "by": "APSC",
+   "site": "https://apsc.nic.in",
+   "scope": "state",
+   "state": "Assam",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Assam topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Assam history, geography and administration"
+    }
+   ],
+   "match": "\\bapsc\\b",
+   "q": "APSC CCE Assam"
+  },
+  {
+   "id": "hppsc-has",
+   "name": "HPPSC HAS",
+   "full": "Himachal Pradesh Administrative Services",
+   "by": "HPPSC",
+   "site": "https://www.hppsc.hp.gov.in",
+   "scope": "state",
+   "state": "Himachal Pradesh",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Himachal Pradesh topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Himachal Pradesh history, geography and administration"
+    }
+   ],
+   "match": "\\bhppsc\\b|\\bhpas\\b",
+   "q": "HPPSC HPAS"
+  },
+  {
+   "id": "jkpsc-cce",
+   "name": "JKPSC KAS",
+   "full": "Combined Competitive Examination",
+   "by": "JKPSC",
+   "site": "https://jkpsc.nic.in",
+   "scope": "state",
+   "state": "Jammu and Kashmir",
+   "cat": "Civil services",
+   "who": "Graduates; age limits and local eligibility set by the state",
+   "stages": [
+    "Prelims",
+    "Mains",
+    "Interview"
+   ],
+   "syllabus": [
+    {
+     "paper": "Prelims",
+     "topics": "Current affairs; history; geography; polity; economy; environment; general science, with Jammu and Kashmir topics; an aptitude paper where notified"
+    },
+    {
+     "paper": "Mains",
+     "topics": "Descriptive papers in languages, essay and general studies, with Jammu and Kashmir history, geography and administration"
+    }
+   ],
+   "match": "\\bjkpsc\\b",
+   "q": "JKPSC"
+  },
+  {
+   "id": "up-police",
+   "name": "UP Police",
+   "full": "Constable and Sub-Inspector recruitment",
+   "by": "UPPRPB",
+   "site": "https://uppbpb.gov.in",
+   "scope": "state",
+   "state": "Uttar Pradesh",
+   "cat": "Police",
+   "who": "Class 12 for constable, graduates for SI, unless notified otherwise",
+   "stages": [
+    "Written exam",
+    "Physical test",
+    "Document verification",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "Written exam",
+     "topics": "General knowledge and current affairs, reasoning, numerical ability, general language; state topics as notified"
+    }
+   ],
+   "match": "\\bup police\\b.*\\b(constable|si|recruit|exam|result|admit|answer|cut)",
+   "q": "UP Police constable SI recruitment exam"
+  },
+  {
+   "id": "bihar-police",
+   "name": "Bihar Police",
+   "full": "Constable and Sub-Inspector recruitment",
+   "by": "CSBC and BPSSC",
+   "site": "https://csbc.bihar.gov.in",
+   "scope": "state",
+   "state": "Bihar",
+   "cat": "Police",
+   "who": "Class 12 for constable, graduates for SI, unless notified otherwise",
+   "stages": [
+    "Written exam",
+    "Physical test",
+    "Document verification",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "Written exam",
+     "topics": "General knowledge and current affairs, reasoning, numerical ability, general language; state topics as notified"
+    }
+   ],
+   "match": "\\bbihar police\\b.*\\b(constable|si|recruit|exam|result|admit|answer|cut)|\\bcsbc\\b|\\bbpssc\\b",
+   "q": "Bihar Police constable SI CSBC exam"
+  },
+  {
+   "id": "rajasthan-police",
+   "name": "Rajasthan Police",
+   "full": "Constable and Sub-Inspector recruitment",
+   "by": "Rajasthan Police and RPSC",
+   "site": "https://police.rajasthan.gov.in",
+   "scope": "state",
+   "state": "Rajasthan",
+   "cat": "Police",
+   "who": "Class 12 for constable, graduates for SI, unless notified otherwise",
+   "stages": [
+    "Written exam",
+    "Physical test",
+    "Document verification",
+    "Medical"
+   ],
+   "syllabus": [
+    {
+     "paper": "Written exam",
+     "topics": "General knowledge and current affairs, reasoning, numerical ability, general language; state topics as notified"
+    }
+   ],
+   "match": "\\brajasthan police\\b.*\\b(constable|si|recruit|exam|result|admit|answer|cut)",
+   "q": "Rajasthan Police constable"
+  }
+ ],
+ "dates": [
+  {
+   "exam": "upsc-nda",
+   "what": "Last day to apply, NDA & NA (I) 2027, 6 pm",
+   "start": "2026-12-22",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://www.upsc.gov.in/latest-updates/examinations/22909/"
+  },
+  {
+   "exam": "upsc-cds",
+   "what": "Last day to apply, CDS (I) 2027, 6 pm",
+   "start": "2026-12-22",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://www.upsc.gov.in/latest-updates/examinations/22911/"
+  },
+  {
+   "exam": "ssc-chsl",
+   "what": "CHSL 2026 Tier I",
+   "start": "2026-12-03",
+   "end": "2026-12-31",
+   "certainty": "announced",
+   "source": "https://exampilot.ai/guides/ssc-chsl-exam-date"
+  },
+  {
+   "exam": "rrb-ntpc",
+   "what": "Graduate CBT 1 begins (CEN 06/2026)",
+   "start": "2026-12-23",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkRBUE5rUm1MSFlqdzNzTFFSa21GNmp3ZmsxdDI1SHp0SnRVN3RoR3dqQXN0OUdHQWJyX08xQ19NRmh6dzBmZ3BnQ1g5amRvOHpsb2IxWHo2YWd2MDBCWnNwUC1qZXZmZjI3QkJJcERSU0d5LTFWT2ZhYWx2dC0yT3MwMkV3NmYyQVpaYWgtRUtlQkVU?oc=5"
+  },
+  {
+   "exam": "ibps-clerk",
+   "what": "Clerk 2026 mains",
+   "start": "2026-12-27",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://examatlas.com/blogs/ibps-clerk-result"
+  },
+  {
+   "exam": "ukpsc-pcs",
+   "what": "Lower PCS prelims 2026",
+   "start": "2026-12-27",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://samvegias.com/ukpsc-exam-calendar/"
+  },
+  {
+   "exam": "upsc-cse",
+   "what": "CSE 2027 notification",
+   "start": "2027-01-13",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://answerwriting.com/upsc-calendar-2027"
+  },
+  {
+   "exam": "bpsc-cce",
+   "what": "72nd CCE prelims (rescheduled)",
+   "start": "2027-01-17",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://bpsc.guru/bpsc-cut-off/"
+  },
+  {
+   "exam": "jee-main",
+   "what": "JEE Main 2027 Session 1",
+   "start": "2027-01-20",
+   "end": "2027-01-28",
+   "certainty": "announced",
+   "source": "https://mycollegepath.in/nta-exam-calendar-2027-jee-main-date-announced.html"
+  },
+  {
+   "exam": "mppsc-sse",
+   "what": "State Service prelims 2027",
+   "start": "2027-01-24",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://gsmitra.in/mppsc-exam-calendar-2027/"
+  },
+  {
+   "exam": "afcat",
+   "what": "AFCAT 1/2027",
+   "start": "2027-01-31",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://cadetsdefenceacademy.com/afcat-1-2027-notification/"
+  },
+  {
+   "exam": "upsc-cse",
+   "what": "CSE 2027 last day to apply",
+   "start": "2027-02-02",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://answerwriting.com/upsc-calendar-2027"
+  },
+  {
+   "exam": "gate",
+   "what": "GATE 2027 (6, 7, 13, 14, 20, 21 Feb)",
+   "start": "2027-02-06",
+   "end": "2027-02-21",
+   "certainty": "announced",
+   "source": "https://www.shiksha.com/engineering/gate-exam"
+  },
+  {
+   "exam": "cuet-pg",
+   "what": "CUET PG 2027 window",
+   "start": "2027-03-01",
+   "end": "2027-03-25",
+   "certainty": "announced",
+   "source": "https://www.sarvgyan.com/nta-exam-calendar"
+  },
+  {
+   "exam": "gate",
+   "what": "GATE 2027 result",
+   "start": "2027-03-19",
+   "end": null,
+   "certainty": "tentative",
+   "source": "https://formsarthi.com/blog/gate-2027-exam-date-admit-card-city-allotment-4-january-exams-from-6-february"
+  },
+  {
+   "exam": "jee-main",
+   "what": "JEE Main 2027 Session 2",
+   "start": "2027-04-02",
+   "end": "2027-04-07",
+   "certainty": "announced",
+   "source": "https://mycollegepath.in/nta-exam-calendar-2027-jee-main-date-announced.html"
+  },
+  {
+   "exam": "upsc-nda",
+   "what": "NDA & NA (I) 2027 written exam",
+   "start": "2027-04-11",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://www.upsc.gov.in/latest-updates/examinations/22909/"
+  },
+  {
+   "exam": "upsc-cds",
+   "what": "CDS (I) 2027 written exam",
+   "start": "2027-04-11",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://www.upsc.gov.in/latest-updates/examinations/22911/"
+  },
+  {
+   "exam": "rpsc-ras",
+   "what": "RAS mains 2026",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "certainty": "tentative",
+   "source": "https://www.careerpower.in/rpsc-ras-result.html"
+  },
+  {
+   "exam": "mppsc-sse",
+   "what": "State Service mains 2027",
+   "start": "2027-05-10",
+   "end": "2027-05-15",
+   "certainty": "announced",
+   "source": "https://gsmitra.in/mppsc-exam-calendar-2027/"
+  },
+  {
+   "exam": "upsc-cse",
+   "what": "CSE 2027 prelims",
+   "start": "2027-05-23",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://answerwriting.com/upsc-calendar-2027"
+  },
+  {
+   "exam": "upsc-cse",
+   "what": "CSE 2027 mains begin",
+   "start": "2027-08-20",
+   "end": null,
+   "certainty": "announced",
+   "source": "https://answerwriting.com/upsc-calendar-2027"
+  },
+  {
+   "exam": "tnpsc-group-1",
+   "what": "Group 1 prelims 2027",
+   "start": "2027-10-03",
+   "end": null,
+   "certainty": "tentative",
+   "source": "https://testbook.com/news/tnpsc-annual-planner-2027-out/"
+  },
+  {
+   "exam": "tnpsc-group-4",
+   "what": "Group 4 exam 2027",
+   "start": "2027-12-11",
+   "end": null,
+   "certainty": "tentative",
+   "source": "https://testbook.com/news/tnpsc-annual-planner-2027-out/"
+  },
+  {
+   "exam": "tnpsc-group-2",
+   "what": "Group 2 & 2A prelims",
+   "start": "2028-01-08",
+   "end": null,
+   "certainty": "tentative",
+   "source": "https://testbook.com/news/tnpsc-annual-planner-2027-out/"
+  }
+ ],
+ "cutoffs": [
+  {
+   "exam": "upsc-cse",
+   "year": "2025",
+   "stage": "Prelims GS I",
+   "unit": "out of 200",
+   "UR": 92.66,
+   "EWS": 89.34,
+   "OBC": 92.0,
+   "SC": 84.0,
+   "ST": 82.66,
+   "note": "",
+   "source": "https://www.clearias.com/upsc-cse-2025-cut-off-marks/"
+  },
+  {
+   "exam": "upsc-cse",
+   "year": "2025",
+   "stage": "Mains",
+   "unit": "out of 1,750",
+   "UR": 739,
+   "EWS": 706,
+   "OBC": 717,
+   "SC": 700,
+   "ST": 694,
+   "note": "",
+   "source": "https://www.clearias.com/upsc-cse-2025-cut-off-marks/"
+  },
+  {
+   "exam": "upsc-cse",
+   "year": "2025",
+   "stage": "Final",
+   "unit": "out of 2,025",
+   "UR": 963,
+   "EWS": 926,
+   "OBC": 931,
+   "SC": 905,
+   "ST": 902,
+   "note": "",
+   "source": "https://www.clearias.com/upsc-cse-2025-cut-off-marks/"
+  },
+  {
+   "exam": "upsc-cse",
+   "year": "2024",
+   "stage": "Final",
+   "unit": "out of 2,025",
+   "UR": 947,
+   "EWS": 917,
+   "OBC": 910,
+   "SC": null,
+   "ST": null,
+   "note": "",
+   "source": "https://www.studyiq.com/articles/upsc-cut-off-2024"
+  },
+  {
+   "exam": "jee-main",
+   "year": "2026",
+   "stage": "Eligible for JEE Advanced",
+   "unit": "percentile",
+   "UR": 93.4123549,
+   "EWS": 82.4164528,
+   "OBC": 80.9232583,
+   "SC": 63.9172792,
+   "ST": 52.0174712,
+   "note": "OBC is OBC-NCL",
+   "source": "https://news.careers360.com/jee-main-2026-cut-offs-for-all-categories-qualify-for-jee-advanced-year"
+  },
+  {
+   "exam": "jee-main",
+   "year": "2025",
+   "stage": "Eligible for JEE Advanced",
+   "unit": "percentile",
+   "UR": 93.1023262,
+   "EWS": 80.3830119,
+   "OBC": 79.4313582,
+   "SC": 61.1526933,
+   "ST": 47.9026465,
+   "note": "OBC is OBC-NCL",
+   "source": "https://www.shiksha.com/b-tech/jee-main-exam-cutoff"
+  },
+  {
+   "exam": "jee-main",
+   "year": "2024",
+   "stage": "Eligible for JEE Advanced",
+   "unit": "percentile",
+   "UR": 93.2362181,
+   "EWS": 81.3266412,
+   "OBC": 79.6757881,
+   "SC": 60.0923182,
+   "ST": 46.697584,
+   "note": "OBC is OBC-NCL",
+   "source": "https://www.shiksha.com/b-tech/jee-main-exam-cutoff"
+  },
+  {
+   "exam": "neet-ug",
+   "year": "2026",
+   "stage": "Qualifying marks",
+   "unit": "out of 720",
+   "UR": 213,
+   "EWS": 213,
+   "OBC": 177,
+   "SC": 177,
+   "ST": 177,
+   "note": "Minimum to qualify; admission cut-offs are far higher",
+   "source": "https://collegedunia.com/exams/neet/cutoff"
+  },
+  {
+   "exam": "ssc-cgl",
+   "year": "2025",
+   "stage": "Tier II Section I",
+   "unit": "minimum marks",
+   "UR": 54,
+   "EWS": 45,
+   "OBC": 45,
+   "SC": 36,
+   "ST": 36,
+   "note": "Minimum to qualify, not the post-wise selection cut-off",
+   "source": "https://testbook.com/news/ssc-cgl-final-result-2025-26-out/"
+  },
+  {
+   "exam": "ssc-cgl",
+   "year": "2025",
+   "stage": "Tier II Section II",
+   "unit": "minimum marks",
+   "UR": 63,
+   "EWS": 52.5,
+   "OBC": 52.5,
+   "SC": 42,
+   "ST": 42,
+   "note": "Minimum to qualify, not the post-wise selection cut-off",
+   "source": "https://testbook.com/news/ssc-cgl-final-result-2025-26-out/"
+  },
+  {
+   "exam": "ibps-po",
+   "year": "2025",
+   "stage": "Mains",
+   "unit": "out of 225",
+   "UR": 75.75,
+   "EWS": null,
+   "OBC": null,
+   "SC": 59.0,
+   "ST": null,
+   "note": "",
+   "source": "https://www.pw.live/banking/exams/ibps-po-cut-off"
+  },
+  {
+   "exam": "ibps-po",
+   "year": "2025",
+   "stage": "Final",
+   "unit": "out of 100",
+   "UR": 46.11,
+   "EWS": 43.64,
+   "OBC": 44.04,
+   "SC": 38.53,
+   "ST": 36.73,
+   "note": "One source only; check your IBPS score card page",
+   "source": "https://www.mahendras.org/blogs/ibps-po-cut-off"
+  },
+  {
+   "exam": "bpsc-cce",
+   "year": "70th CCE",
+   "stage": "Mains",
+   "unit": "out of 900",
+   "UR": 445,
+   "EWS": 428,
+   "OBC": null,
+   "SC": null,
+   "ST": 403,
+   "note": "EBC 420",
+   "source": "https://www.drishtiias.com/blog/bpsc-70th-cce-final-result-2026-pdf-cutoff"
+  },
+  {
+   "exam": "bpsc-cce",
+   "year": "70th CCE",
+   "stage": "Final",
+   "unit": "out of 1,020",
+   "UR": 528,
+   "EWS": 528,
+   "OBC": 528,
+   "SC": 493,
+   "ST": 508,
+   "note": "OBC column is Bihar's BC category; EBC 523",
+   "source": "https://www.drishtiias.com/blog/bpsc-70th-cce-final-result-2026-pdf-cutoff"
+  },
+  {
+   "exam": "rpsc-ras",
+   "year": "2026",
+   "stage": "Prelims",
+   "unit": "out of 200",
+   "UR": 70.69,
+   "EWS": null,
+   "OBC": null,
+   "SC": 60.85,
+   "ST": 63.53,
+   "note": "Non-scheduled area, general posts",
+   "source": "https://testbook.com/news/rpsc-ras-cut-off-2026-out/"
+  }
+ ],
+ "states": [
+  {
+   "name": "Andhra Pradesh",
+   "bodies": [
+    {
+     "name": "APPSC",
+     "url": "https://psc.ap.gov.in"
+    },
+    {
+     "name": "Police SLPRB",
+     "url": "https://slprb.ap.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Arunachal Pradesh",
+   "bodies": [
+    {
+     "name": "APPSC",
+     "url": "https://appsc.gov.in"
+    },
+    {
+     "name": "APSSB",
+     "url": "https://apssb.nic.in"
+    }
+   ]
+  },
+  {
+   "name": "Assam",
+   "bodies": [
+    {
+     "name": "APSC",
+     "url": "https://apsc.nic.in"
+    },
+    {
+     "name": "Police SLPRB",
+     "url": "https://slprbassam.in"
+    }
+   ]
+  },
+  {
+   "name": "Bihar",
+   "bodies": [
+    {
+     "name": "BPSC",
+     "url": "https://bpsc.bihar.gov.in"
+    },
+    {
+     "name": "BSSC",
+     "url": "https://bssc.bihar.gov.in"
+    },
+    {
+     "name": "Police CSBC",
+     "url": "https://csbc.bihar.gov.in"
+    },
+    {
+     "name": "Police BPSSC",
+     "url": "https://bpssc.bihar.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Chhattisgarh",
+   "bodies": [
+    {
+     "name": "CGPSC",
+     "url": "https://psc.cg.gov.in"
+    },
+    {
+     "name": "Vyapam",
+     "url": "https://vyapamcg.cgstate.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Goa",
+   "bodies": [
+    {
+     "name": "Goa PSC",
+     "url": "https://gpsc.goa.gov.in"
+    },
+    {
+     "name": "GSSC",
+     "url": "https://gssc.goa.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Gujarat",
+   "bodies": [
+    {
+     "name": "GPSC",
+     "url": "https://gpsc.gujarat.gov.in"
+    },
+    {
+     "name": "GSSSB",
+     "url": "https://gsssb.gujarat.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Haryana",
+   "bodies": [
+    {
+     "name": "HPSC",
+     "url": "https://hpsc.gov.in"
+    },
+    {
+     "name": "HSSC",
+     "url": "https://hssc.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Himachal Pradesh",
+   "bodies": [
+    {
+     "name": "HPPSC",
+     "url": "https://www.hppsc.hp.gov.in"
+    },
+    {
+     "name": "HPRCA",
+     "url": "https://hprca.hp.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Jharkhand",
+   "bodies": [
+    {
+     "name": "JPSC",
+     "url": "https://www.jpsc.gov.in"
+    },
+    {
+     "name": "JSSC",
+     "url": "https://jssc.jharkhand.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Karnataka",
+   "bodies": [
+    {
+     "name": "KPSC",
+     "url": "https://kpsc.kar.nic.in"
+    },
+    {
+     "name": "KEA",
+     "url": "https://cetonline.karnataka.gov.in/kea"
+    },
+    {
+     "name": "Police",
+     "url": "https://ksp-recruitment.in"
+    }
+   ]
+  },
+  {
+   "name": "Kerala",
+   "bodies": [
+    {
+     "name": "Kerala PSC",
+     "url": "https://www.keralapsc.gov.in"
+    },
+    {
+     "name": "CEE (KEAM)",
+     "url": "https://cee.kerala.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Madhya Pradesh",
+   "bodies": [
+    {
+     "name": "MPPSC",
+     "url": "https://mppsc.mp.gov.in"
+    },
+    {
+     "name": "MPESB",
+     "url": "https://esb.mp.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Maharashtra",
+   "bodies": [
+    {
+     "name": "MPSC",
+     "url": "https://mpsc.gov.in"
+    },
+    {
+     "name": "CET Cell",
+     "url": "https://cetcell.mahacet.org"
+    }
+   ]
+  },
+  {
+   "name": "Manipur",
+   "bodies": [
+    {
+     "name": "MPSC",
+     "url": "https://mpscmanipur.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Meghalaya",
+   "bodies": [
+    {
+     "name": "MPSC",
+     "url": "https://mpsc.nic.in"
+    }
+   ]
+  },
+  {
+   "name": "Mizoram",
+   "bodies": [
+    {
+     "name": "MPSC",
+     "url": "https://mpsc.mizoram.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Nagaland",
+   "bodies": [
+    {
+     "name": "NPSC",
+     "url": "https://npsc.nagaland.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Odisha",
+   "bodies": [
+    {
+     "name": "OPSC",
+     "url": "https://www.opsc.gov.in"
+    },
+    {
+     "name": "OSSC",
+     "url": "https://www.ossc.gov.in"
+    },
+    {
+     "name": "OSSSC",
+     "url": "https://www.osssc.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Punjab",
+   "bodies": [
+    {
+     "name": "PPSC",
+     "url": "https://ppsc.gov.in"
+    },
+    {
+     "name": "PSSSB",
+     "url": "https://sssb.punjab.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Rajasthan",
+   "bodies": [
+    {
+     "name": "RPSC",
+     "url": "https://rpsc.rajasthan.gov.in"
+    },
+    {
+     "name": "RSSB",
+     "url": "https://rssb.rajasthan.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Sikkim",
+   "bodies": [
+    {
+     "name": "SPSC",
+     "url": "https://spsc.sikkim.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Tamil Nadu",
+   "bodies": [
+    {
+     "name": "TNPSC",
+     "url": "https://tnpsc.gov.in"
+    },
+    {
+     "name": "TNUSRB",
+     "url": "https://tnusrb.tn.gov.in"
+    },
+    {
+     "name": "TRB",
+     "url": "https://trb.tn.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Telangana",
+   "bodies": [
+    {
+     "name": "TGPSC",
+     "url": "https://www.tgpsc.gov.in"
+    },
+    {
+     "name": "Police TGLPRB",
+     "url": "https://www.tgprb.in"
+    }
+   ]
+  },
+  {
+   "name": "Tripura",
+   "bodies": [
+    {
+     "name": "TPSC",
+     "url": "https://tpsc.tripura.gov.in"
+    },
+    {
+     "name": "JRBT",
+     "url": "https://jrbtripura.com"
+    }
+   ]
+  },
+  {
+   "name": "Uttar Pradesh",
+   "bodies": [
+    {
+     "name": "UPPSC",
+     "url": "https://uppsc.up.nic.in"
+    },
+    {
+     "name": "UPSSSC",
+     "url": "https://upsssc.gov.in"
+    },
+    {
+     "name": "Police UPPRPB",
+     "url": "https://uppbpb.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Uttarakhand",
+   "bodies": [
+    {
+     "name": "UKPSC",
+     "url": "https://psc.uk.gov.in"
+    },
+    {
+     "name": "UKSSSC",
+     "url": "https://sssc.uk.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "West Bengal",
+   "bodies": [
+    {
+     "name": "WBPSC",
+     "url": "https://psc.wb.gov.in"
+    },
+    {
+     "name": "Police WBPRB",
+     "url": "https://prb.wb.gov.in"
+    },
+    {
+     "name": "WBJEEB",
+     "url": "https://wbjeeb.nic.in"
+    }
+   ]
+  },
+  {
+   "name": "Andaman and Nicobar (UT)",
+   "bodies": [
+    {
+     "name": "Administration",
+     "url": "https://www.andaman.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Chandigarh (UT)",
+   "bodies": [
+    {
+     "name": "Administration",
+     "url": "https://chandigarh.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Dadra & Nagar Haveli and Daman & Diu (UT)",
+   "bodies": [
+    {
+     "name": "Administration",
+     "url": "https://ddd.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Delhi (UT)",
+   "bodies": [
+    {
+     "name": "DSSSB",
+     "url": "https://dsssb.delhi.gov.in"
+    },
+    {
+     "name": "Delhi Police",
+     "url": "https://delhipolice.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Jammu and Kashmir (UT)",
+   "bodies": [
+    {
+     "name": "JKPSC",
+     "url": "https://jkpsc.nic.in"
+    },
+    {
+     "name": "JKSSB",
+     "url": "https://jkssb.nic.in"
+    }
+   ]
+  },
+  {
+   "name": "Ladakh (UT)",
+   "bodies": [
+    {
+     "name": "Administration",
+     "url": "https://ladakh.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Lakshadweep (UT)",
+   "bodies": [
+    {
+     "name": "Administration",
+     "url": "https://lakshadweep.gov.in"
+    }
+   ]
+  },
+  {
+   "name": "Puducherry (UT)",
+   "bodies": [
+    {
+     "name": "Recruitment portal",
+     "url": "https://recruitment.py.gov.in"
+    }
+   ]
+  }
+ ]
+}
