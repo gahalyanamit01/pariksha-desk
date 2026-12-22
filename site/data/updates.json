@@ -1,14 +1,14 @@
 {
-"checked": "2026-12-22T15:06:18Z",
+"checked": "2026-12-22T20:48:32Z",
 "hourly": true,
-"last_success": "2026-12-22T15:06:18Z",
-"added": 316,
+"last_success": "2026-12-22T20:48:32Z",
+"added": 345,
 "sources": [
 {
 "name": "News feeds",
 "url": "https://news.google.com",
 "ok": true,
-"items": 1973,
+"items": 1977,
 "error": null
 },
 {
@@ -35,9 +35,9 @@
 {
 "name": "NTA",
 "url": "https://nta.ac.in/NoticeBoardArchive",
-"ok": true,
-"items": 1,
-"error": null
+"ok": false,
+"items": 0,
+"error": "no readable notices"
 },
 {
 "name": "RRB Chandigarh",
@@ -89,6 +89,78 @@
 "UPSC"
 ],
 "items": [
+{
+"id": "4b8bb063d1a3",
+"title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNEpoeDhTWlRVYUQ0aW9EcXBZTXJZWHRIN2o1cDNxaUhBVVg2VHFkX2VQQmpTUW9JV3FQc3NNcUNMLVd3eURYYWNyZ3BmVHJndTdraVFwd203THJYQjNIeWdWa0d5cEdTdkJZaEpVaVFjZTdpSk9IcWp4WVN3dWlNQk9FVEt4dGh6TXk3aG55UTBmWXYwdUJDeGlMODQ5dzJlZm1UX1Y2UmtEWi1Wc21obnB2ZlY0YjVYd0lxX21sYmlfY1JEOGlJSGcycw?oc=5",
+"source": "Careers360",
+"exam": "jee-main",
+"kind": "notification",
+"date": "2026-12-22T18:01:46Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "24b75074a6f3",
+"title": "TNPSC Group 1 prelims results announced; 1,025 candidates qualify",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl91bFhqMEdLbEZRSEdBc0wzc1FLSFUzbFZrRFgzdWNUM0JZMUxnb1FVVGpnczRuUVFMVXFFREs1ZVZhcHpSUm9Fb240bmxjWU5jeVMxQ1NMSVpsdngzc1RqUmdrNVhqbTExaTl0dHgyTEx5dG1tbU5EUV9GQXotVkNwWDJWQXhSc2F1enRWbnpQVVoyYWNEM2NEMFd1VFFtMDhSM2tlRVVhODB5eGRueDZrRnlzenZQM2trazhkSDQ?oc=5",
+"source": "Dinamalar",
+"exam": "tnpsc-group-1",
+"kind": "result",
+"date": "2026-12-22T17:50:12Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "09670b22f7d9",
+"title": "MPPSC Law Officer Recruitment 2026: Permanent Government Job | Salary ₹39,100 + ₹6,600 Grade Pay",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc3o2dEZuT28wZ2NVblNIOU14Q1Izems4SlpEakhPbkt4YkpWUmRkamlQRUV2b0R4S3ZwWS1RY2NIaXZUUHZPcTVEMnJwM21ZTWFxaGpfS1BUT2dWZE9PM2JxT2NVeWZSMzlFd01ES1JMdHl3T0ItLVMwMzFLN09JRUlNRXFudC02NWExNU8xMWxZUlRnWG1zcUxWTFhaSTNtb1RrajdiWVNMbUZpRjFwaWNoUklnZEEyLUlMb0MySzdLc0ZlSUlzNzgxS2Vqd0ZIWWliTm1oNUtoRVc4NDlDMQ?oc=5",
+"source": "Legal Maestros",
+"exam": "mppsc-sse",
+"kind": "notification",
+"date": "2026-12-22T17:43:03Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "195d22102738",
+"title": "MPPSC ADPO Result 2026: 343 Candidates Shortlisted for Interview for 107 Posts, Check Merit List at mppsc.mp.gov.in",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTJnN3lhQW96emdRcU5SOG9FbXRBU3hmMnlnd2tTMUVEaE9PWm5GOXdYMVRnUU16ZkhJUzdETFFwdzd2Z3MzNm13RFZhakwtOUp6eEpOQ0RseFh0MFRkaWRoWmVlZC1CMkVqUEV6M21SMWRGNDY4X05WcGxVRGVyMnllaTJlamtIMW1odllHak9fY1E2MmNscW5JWGVncndiY0VN?oc=5",
+"source": "theopenpress.in",
+"exam": "mppsc-sse",
+"kind": "result",
+"date": "2026-12-22T17:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "6f202472099d",
+"title": "RRB JE CBT 2 Exam Date 2026 OUT, Check Important Dates and Other Details",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DQ2VGeEJDMF9UdmRYVHpBd1R5aU1wekl0cFJNX0VLTUpIbWozclkwVDM2WmhPN3VxOHNfa2FGejJOZWlHa1o2WE5YODB5N2g5ZW1NYjlBcWliT3pkT09odEc5dDNKRWs?oc=5",
+"source": "PW",
+"exam": "rrb-je",
+"kind": "exam-date",
+"date": "2026-12-22T15:54:17Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "23e7b00609f6",
+"title": "CUET PG 2027: Registration (Open), Exam Date, Eligibility, Syllabus, Pattern",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiN05pT1ZoZElhbWVjVDVxamxvSERfVjlybG9qLVBPUFdqRkUyUnpmc2VFVVlIX0tvdUVrOVdSaU04S2pkZ2xldXZ4WmRQSTFhc1dCZkItYzBnOGFyNzRDY29SN3VMNTg1ZlR0UlZ6Z2tVNjF0Wnc?oc=5",
+"source": "Shiksha.com",
+"exam": "cuet-pg",
+"kind": "syllabus",
+"date": "2026-12-22T15:30:24Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
 {
 "id": "6a90d59cbbcc",
 "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
@@ -206,6 +278,18 @@
 "kind": "exam-date",
 "date": "2026-12-22T12:59:24Z",
 "seen": "2026-12-22T14:45:12Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "e75c53e582c3",
+"title": "CAPF Vacancy 2026: 93,139 Vacancies in CAPFs & Assam Rifles",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaVNEZm9rU212Q2FRN2UteUs1b0JKQ3dUSldPSUliTXVtTmJoaFhjQmhzQ0pqOU9DNEFUamNCMDRFaEFNMGp3c25LZXlEczlhNUJraGtXcURidVVwWFloTXg2a1p0OWhZVFdZOFFoZU0xN3pqUkVGei1sUk5sM1k5YmtlTmg?oc=5",
+"source": "PW",
+"exam": "upsc-capf",
+"kind": "notification",
+"date": "2026-12-22T12:59:22Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -690,6 +774,18 @@
 "unconfirmed": false
 },
 {
+"id": "c79f450dbf1a",
+"title": "12,744 Qualify in RPSC RAS Prelims Result 2026",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTDNSRE50cV9IR2VTUmJIV29SSTdIaE9TMU1pUkh0eW9UaEFHRWRGYThPa19QLXZuN0JZMWp6MzdIMXhiMFNZbVgyX0VfU1NhSGFXeGZVdEpQQQ?oc=5",
+"source": "informeia.com",
+"exam": "rpsc-ras",
+"kind": "result",
+"date": "2026-12-22T07:56:40Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "67f3f86bc99a",
 "title": "CUET PG Syllabus 2027 OUT; Download Subject-Wise PDF @nta.gov.in",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNEtNSmxObVl5S3ZzbHNINmlQQUN1ak5LMjlZVEY5WnBZOVhPaEM2Q2tXcWI4RFBWendYSXdfYk8zaEM1dFJxbUVKaXdpdFVMMmVxT0VBbEc2RFg0MjFmcF9uZUFXaXk1UHM1RzRrS2c3cmJxMlpUb19CVVNZZ05PblRBN0RoR0ZZRXNVZ2EtQ0hSaWxXYlBMN2o5SVoyODVJUFR2QkMzTHc2dDBtRFBnVXNaNA?oc=5",
@@ -950,6 +1046,30 @@
 "kind": "exam-date",
 "date": "2026-12-22T05:42:00Z",
 "seen": "2026-12-22T14:45:12Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "a61681ed62c1",
+"title": "CUET PG 2027 Registration Starts @nta.gov.in, Check Application Fee and Required Documents",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pQ0Z0RFdHaUM3Z2NhUlYwaE5MZy1yR0sxYU54TTRKRWM5U0lUQUlqc21fcmdKaWF6TmtfNDNtbXplVXdrNVdyQTRkMnhvNXd0RDFQVHVHaEF6eC1hMmhxVlFVV3pISEFtTjBwaHF3?oc=5",
+"source": "Adda247",
+"exam": "cuet-pg",
+"kind": "notification",
+"date": "2026-12-22T05:38:33Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "258c4acb2b81",
+"title": "CUET PG Registration 2027 Starts @nta.gov.in, Important Dates, Steps to Apply",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByN0xwbXlGcjBNRTEwTGZURVQyaEd5Z0NFcmRaaWlOQXNvSTJTU2lhS2VDRUdQZXVJelA2Wldzb09FWTFIQ1Z3cVdYYlpjTlEtUVl5WHJhTUVfbVVwLUdCQlZwZFN1NkMx?oc=5",
+"source": "Career Power",
+"exam": "cuet-pg",
+"kind": "notification",
+"date": "2026-12-22T05:30:49Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -1782,6 +1902,18 @@
 "unconfirmed": false
 },
 {
+"id": "4e19480e6d7c",
+"title": "Today News Headlines for School Assembly, December 22, 2026: CUET PG registration begins, Iran hits US base in Kuwait",
+"url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNa3NLOW4tMExsVDg3dnZMSkdNN3lNMlQzZFI2TURSMlNVYTJEei0yWGdFc1ZLOE1udnJiQ2ZWbWhnSDB0ekRjeVlOajlPUHQyR2twbG5ROEpqbVpoTVNrWmN2QTE0bkV4aEVZRnVkbXJyUlJCVFd6eV9DRjJUZzF1LTNIU08tWUJ5MFRQRGZWUWg4Qmo4TXA3Qmh6Q2EyMDhPSG9LOVRyamdxZWZzd2FTMjJQRHNSWXVOc0pRZ2VRMXBvZkI4R2NZbmw4VWVMQTBDbWxibGFkdXpib0hFM25XZ3FDbS1GaTZrRlhXNzFMMmh2dDZkQ3J4clFBbk5oWDZYWDN6MEd6ZEVpd2dTbG90OEFtSlBWRTVYU1NxeXNKOHY3dmdIOGpqX1N2c9IBsgJBVV95cUxNV3YwNXpibTJDOGNndk5OOGNHbmQxXzFnQVQtNDgtdlo0cHlrUVdrUDN1RjRkREtPaldfY0UyN1Nmdks4UWxjczhpNmRuVjdiSnd4M1BFLXFtdTRlSkRRLVE4Z2NaaVNBeVhfSUZzQThLNFIxNV9hRHZrVjkyMlR5emdIZmFYak05ZHE1VVk4bWFpZXZWRHdOMGpTUGxvV2tNemxPaWNXaXQ4N2NDOFk1WlVWblV5YTB4eEY4ektxWVk3VVppcVZjaGpfdHQ5N3pPQk05QmFZM0Z0a25PcS0xajJ1ZUFMNDJKQi1aZ3FGdjd0aHRreEJVNFA5cFhyTTdHN0NGMWZ4VThrWktWcEdjWUpITU9oR1F6ZDVpSlNaSUZEWUZnOTUzOXhTbjUydlJ1Wmc?oc=5",
+"source": "The Indian Express",
+"exam": "cuet-pg",
+"kind": "notification",
+"date": "2026-12-21T12:00:08Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "a69b800209fe",
 "title": "SSC CHSL Apply Online: Eligibility, Steps and Mistakes",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WeXhNSXBVQVVBbW9qV1FxVkV4Q19rZGtfNzZrV0tWVmFmbnNKdnVoX1JHSGxzVTRFQzBUc1dlVmpEVk1hZXlGTTdQcjRqMXE4VXYtRnN5SQ?oc=5",
@@ -1816,6 +1948,18 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": false
+},
+{
+"id": "2b88ad616339",
+"title": "CUET LLM 2027 Cut-Offs: Check Expected Cutoff Marks",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaFBMY0w4ZllPbkgwM05xaGVzWk1VTFp3MDQwUUIwRzZZZEtIUWlaVVpXQnBqZDVfTmlEZktDUF8zanQydXIwQnpiOWFUMjQwZGJkeUl3SjBkdlRBVGQwaWxhOA?oc=5",
+"source": "Careers360",
+"exam": "cuet-ug",
+"kind": "cut-off",
+"date": "2026-12-21T11:36:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": true
 },
 {
 "id": "881672579f2f",
@@ -2766,6 +2910,18 @@
 "unconfirmed": false
 },
 {
+"id": "1451e27ec177",
+"title": "CLAT 2027 Result Controversy: Aspirants Question Answer Key, Rank Inflation; Demand Re-Exam",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFFvUHZwSkRJcG5Tb1V4NWdUWkhUVzlsaVZtZlJnQkxjSGo0VnFjQUJXUnpGMVY0N0w2V2gwZ0JicHNSVUpqREhvNlpKd3dIeUVFZFNob01oSml0b2pjZWN3QWNtRkJ5X2RkYjNUNld4aUZhRG1LcTBxSV8wZVBtQVp1Nk1YNmZaYW9BVENoZm5EdGpPamFaUlZSY2VGWUlNUjVrR2VoR1B4bkpqUlpkZllZQU5Md3p3cXdsbkxhdTQtSUpySkpzdWNPdmhtSWNwejdFeHhjaldNdFNzOWfSAeMBQVVfeXFMTW10N2tsYWw1azYwZEZ3NXlFeFRRZDlVOUg1UnNZMjJ0UEdZaVhGVHNXWXk4TWJRemlNeUttLVJFNWxoeGdra0N3T090c0tDdG9STHJDU2pYUzlKZ1RvZjBwQzlDc3ROR2Jtem5DRTMyMkRoUkZxNTFycnpWWGVBZHg2aXc5ZVM5akpOeGg4bXZxYlI2TGZxTU5DTVV1SW00YmhCZ0g5Y25hMW9pa2hUWlN5NjhEZ2ZWc1Z5d19Pc0dvVHd1SXU5dVItaGNOdENmTUptc0c3Rkh5M3JCUzdXYWJZSDQ?oc=5",
+"source": "Telegraph India",
+"exam": "clat",
+"kind": "result",
+"date": "2026-12-19T10:00:52Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "9392c9685a83",
 "title": "SSC MTS & Havaldar 2025 First Round Result Analysis: Sharp Vacancy Dip, Sky-High Northern Cut-Offs",
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVRjgwOTdWSVhOVkJhc25zVFAzemdDVkZlVTVJRGNZNUVHbXpPLXRQY2IyRmltRS14T1pnYl82bF84YURVSHFIcXJremhTNG1SX0xhTFNZU3didDRRbkYtdkJKUjI4NkkyQnBIamxSYVZndTN5amRoRjV2MGQ?oc=5",
@@ -3582,6 +3738,18 @@
 "unconfirmed": false
 },
 {
+"id": "29cda1b13db4",
+"title": "IBPS RRB PO Score Card 2026 Out: Check Download Marks",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkw1dWdZQkZFcjVlNTFQbWNsUDRBeXdrYkh3VkVNc0dBa2kzQ2o3VmxYWmFhMUJwRFZOeWhoU0JwR0d2amJfeUU0M0RNZzZaaUtWbTFQdTBHMGxwSEU1dEVRX1JQQ3dpVU00MDJoVHItdnNnY1FfSVdJaVFJVVl3cEhTTUQzRWtzd2UtczgxQk4?oc=5",
+"source": "KollegeApply News",
+"exam": "ibps-rrb",
+"kind": "score-card",
+"date": "2026-12-18T13:07:41Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "c72f22a2c968",
 "title": "IBPS RRB PO Score Card 2026 Out – Download Prelims Marks at ibps.in",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0lueWZSSFZTeUxZOHJBVkx4UHpReDZtdHVGVXpVeVFvS1k3d2JrYkVQeG1Nbm1lRGppWnpyRjNDLXRXWm5GZmZOd1ZWYmNQZnh1RENGTmt2QnNqb3NHN3pfYTlUdDRxUlUtc2c0eGFKZXRTT3BLZU1MWW9XTTB6Z1ByWQ?oc=5",
@@ -3724,6 +3892,18 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": true
+},
+{
+"id": "3bdafb50906c",
+"title": "IBPS RRB PO Prelims Score Card 2026 Out, Direct Link",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vcU1kUG5ybldlV0RLeHo3MkdvXy1feGNFU2Z5OWF4cWV0QVJZbHBQOUl0YUlXdE53UThHeUo2Y09JbWxzVDRmRWF2akJaU3lYRmVVVGdjcWtWeGlmeEloZUxRWklwaUh1T2pvWjZDQ3lkUUUxeExpempJWlJyZEk?oc=5",
+"source": "KollegeApply News",
+"exam": "ibps-rrb",
+"kind": "score-card",
+"date": "2026-12-18T10:05:48Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
 },
 {
 "id": "2cce1066edc1",
@@ -4686,6 +4866,18 @@
 "unconfirmed": false
 },
 {
+"id": "50b3436b462e",
+"title": "Before CLAT 2027 Results, NLU Delhi Declares AILET 2027 Results",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmszbW1HX2wxTFV0RnE2RE5pVHA5Mld1TzlITHlhRmN6OTlVRk5SY1Y3Um9rRGpqbzJKajBSTXB3UG9RSDRDdVlzYWNYcmtISXlTZVdOM2pVc3h5c0FUdnpzRkxaUTAzOEdLZ2VnemNoakhEQ2FRUmN5cHM1Y2FhbUlTZW9qZXdCTVdvUk5ORkhRVnlJWG1VWFpaeldHcTA?oc=5",
+"source": "Careers360",
+"exam": "clat",
+"kind": "result",
+"date": "2026-12-17T09:08:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "1d7a2627a1b0",
 "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
 "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT2FfRk12LUdhWE5ncldULWUtaUFyN3hLTjFXckc3NVhDTGxSUXlqRl9HN05WdWdHR0lYcDh3VUZtLTNGbV9FR3Vzd2pqMnNvTHJZa1A4V0NMXzlQd1g2N1BJLVZGQm8zRmUxRGpTTDBIbUdVOWktT29EdUI3N193ZzRJNFJJR21JUzc3N0xVQlJUejJuSE9fQUJxNTRhTG15YlZPSkVPY0tUN3hEbkcwdlpMellQRmFpcXhlU05qZ0MzSVgtSFdodEo3NGrSAdQBQVVfeXFMTVNQWWtmNGI5OElfMnFxRTdVT1h4VUxINkZfbWdsN0tYTmJzRGJIUUtqR2pRRlMxMk16am9GWnlEeDRVd2xRUlFfY2hpd2V3VHpJRlY2d1pOZHFRbUMyZWJLUTBEOWRleXk4ZC1ZNnplTFIydkpnR2tQNWkxV2FaYW54a01nR0F1VzZWOUZCdXVvdVk0OTA5SjVhV0tRY0haMlVnbW50bFI3UXFmakRKMHhCZ2xrM3N4VGcwZGVSN3NYTHJDeS05ZkJJTFNWRGdaN3dKUVk?oc=5",
@@ -4744,6 +4936,18 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": true
+},
+{
+"id": "06e9e014dbf5",
+"title": "IBPS PO Interview Call Letter 2026 Out @ibps.in, Download Admit Card Link",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ySnB5bHB2M0RMM1p3X2pWSzhrRFhRXzU1Y0pXa1ozMks1bFRCcS12ZGVCS1NYbXJqQVNFZmhGeVlFanRWQlV6anNfNUIwQUloNTJVX0M4dFdwNkx4Z2JMRU5iOU5MZHdsdURlU0RZY0Y?oc=5",
+"source": "Bankersadda",
+"exam": "ibps-po",
+"kind": "admit-card",
+"date": "2026-12-17T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
 },
 {
 "id": "d83b7a822f72",
@@ -4960,6 +5164,18 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": true
+},
+{
+"id": "19a2182ee027",
+"title": "UP Police SI Confidential & ASI Clerk Recruitment 2026 Notification Out for 151 Posts",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdzFQMnNiaHRoNDBRNUliMWthUnoyTWtQSXJHN2pJOU9aYXVpRGdNZmI0WVNhcmJaVEV5Um02OE5YVTBJNzVaZm1oNWpNcVh3UkVLdnVFQUFQLW9IN1hCU01wcHZBSWRVU3RENHkzX1FPa0F3cTFYZ3ZHc01vQ1YxeWh6U0xOWEQ5Yl91aEpIX3hCUQ?oc=5",
+"source": "Career Power",
+"exam": "up-police",
+"kind": "notification",
+"date": "2026-12-17T07:49:25Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
 },
 {
 "id": "7cc991620aea",
@@ -5380,18 +5596,6 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": false
-},
-{
-"id": "d51315ad74da",
-"title": "CUET PG 2027: Tentative Dates (OUT), Registration (Anytime Soon), Eligibility, Syllabus, Pattern",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiN05pT1ZoZElhbWVjVDVxamxvSERfVjlybG9qLVBPUFdqRkUyUnpmc2VFVVlIX0tvdUVrOVdSaU04S2pkZ2xldXZ4WmRQSTFhc1dCZkItYzBnOGFyNzRDY29SN3VMNTg1ZlR0UlZ6Z2tVNjF0Wnc?oc=5",
-"source": "Shiksha.com",
-"exam": "cuet-pg",
-"kind": "syllabus",
-"date": "2026-12-16T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": true
 },
 {
 "id": "0038669664e1",
@@ -6138,18 +6342,6 @@
 "unconfirmed": false
 },
 {
-"id": "59c03fc43c19",
-"title": "CUET PG 2027 Registration Live Updates: Notification, New Advisory, Date @nta.gov.in",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYjMzZFNsMkRWRjVGUVJqbmF1Wnc2VWlHLTJ6SHMtOTNQNUg3cTI4T0lxaURxUENiWEdjQVNIUHhXbzB3R3ZucWxXRXh1Nm0wRjRYWWV1ZGhQNGJvOFpKZExLUWZ3cnh5RHJYVXNkcXFxb3BMY296bjNObGFxcGpJamFFRjYzZ0syR1g4VDZuSGlQWlhFOXo4?oc=5",
-"source": "Careers360",
-"exam": "cuet-pg",
-"kind": "notification",
-"date": "2026-12-15T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
 "id": "23b495270c4c",
 "title": "UGC NET Admit Card 2026 Out, Download December Hall Ticket PDF",
 "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdFJIcEZRRHBhblJlOGFySUdCV0I2WWt6NV8yS0FlX2tnLVZGSFJhb2JJSkdBZDFvZG5SNVR1aVhsME04bi0xTGZzLVBHYnlxTGljMHNDWHFPd2xvNGpHbGJQQ0xSUmNEdGZIZlhPSjduZmxhLUVvdmNac2NRQTJ6SjR3?oc=5",
@@ -6246,18 +6438,6 @@
 "unconfirmed": false
 },
 {
-"id": "172331bf255e",
-"title": "CUET PG 2027 Registration Soon: NTA advises candidates to update aadhaar details at Digilocker | Competitive Exams",
-"url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVWI1YW5aR1ZpdFNxakNham9UMzBGcGc3dExKRWhUdUlwUWJmb0dQWDlQeHN3V1JnVlFIeVZrT1oyb2RsQ3RURXNRdFA4Z1FqSDdLSjhTUjhWRV9xVzFEVnEzWjNHakU3Y2hmWjBOc3psc3h2VVRwU0I3WHBYRHcwcHpERnREQ284c2VQczFfZFBCUWNDUlhZNFFXMlBxR3NucWZXUVgxMGZzTlRPQV9GQUR5UXRaMHJ2ZXlVM1BfdVdkc1g1UEE1M2hFSWtjMnRIZHVsU3N0aklGWlNPdVVzblVidGxlcXg0RHkyaWVNLVhZd1VSdFBfZEtQLWpsd004bUhF0gGIAkFVX3lxTE5DTndFd05tb1MzekdWdWFtQlk0bTFLVUhoUUlvdzQtVWVGdWFaS2ZqVklfZkJjbFotZHg3SnBhRUtEcmpqeGxlVGVPS19kTmlfTFNYcnBhcTg1elFkbVo1cE9YTGllc3pSMk83dkprdVZBaUlmd3hPcHBYT3k4czc1R1RrOUZoYTNzZ2FNOUVjd1Y0UGgtMVduTXJiaTVPYzVHUWlpY20zSFk3M25kbGJ3amV6M3MxUmpaZWxzR3p3eUlmZ0RiR00xRE54bWlNdlNEckl5eHJiUU82VG93cmt1Q0xzUU52VVAzQlotNFppakRDMERyVDA5STE4MkNsTjVkVVB6bDQtQQ?oc=5",
-"source": "Hindustan Times",
-"exam": "cuet-pg",
-"kind": "notification",
-"date": "2026-12-15T06:31:42Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": true
-},
-{
 "id": "447f840bd1a7",
 "title": "GATE 2027 Subject-Wise Exam Schedule Released, Check Paper-Wise Dates",
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM25acUg2TFdleV9SVmdPbmRRS25XSUNDY3FNY3luNkpKeURjRVh3SlJuelhDb29ZcHMyZXFpY1V1ZFVmMzZjTVlrZUtpbThuTFdVMVQwRDA4NV9JR19tZ29EMS1NeDk0YVJhaWxrNEdVUmZvWnZWSVNZY0w2Zkh2RXEwMFN4V3YwWmFRNE1wYkRXN0N4SkxzMWVBdlFsUGk3NnVhZ1k5LVB4YjYw0gG0AUFVX3lxTFBNekYtX3J0ZTVIcWQ5cUhtSzU2S3l5TDNmU2VNb0hoeHRsWXVVUlZ3QVRYdG9tWUR0dzlfR0V4RWtKc2EyMENRLTJidXYyM1EzOFBBNHJBZ3FFUWtNX05nZTViMHR0NnRGcVpwTm1oZ2hmak9lX1FCSXUtLWIxSFk1Qm5CS3pQYTZ0ZVBvdS1MMzFUUXp4NkRhQXBoTU9SX3ZkSTIyeURkNDIzMFk3SnJjelRSUA?oc=5",
@@ -6318,6 +6498,18 @@
 "unconfirmed": true
 },
 {
+"id": "cfdc1a869aa9",
+"title": "GATE 2027 Time Table Released: Check Schedule, Timings and Important Dates",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ1JCbnNUZUJ4RXd3Nl9vMjVfcWFXQm9wbV9KN0xHdFhPTFotYmxXcHpnc2dMc3pjQXJacm9wUlFIQ2FQUjFMeUJxY3N0NXE0bk13RExZY1J3SzdfdVRTWWR1bHEzYVFqUjVWMzA4TEZsVWFCUS1oUWI4bHF2R0NCQjA4MUVQYV82SmhLemFDUllIOU9sNkpvZjlVMUNCUm1mSXpHUTJ0RHhaTnIyV3FjNjFPWXp2NW53NjY3UDZhRFNlQXVSV2w1SFdiUQ?oc=5",
+"source": "Sakshi Education",
+"exam": "gate",
+"kind": "exam-date",
+"date": "2026-12-15T05:16:47Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "6b3da2ba7688",
 "title": "GATE 2027 Exam Schedule Out: IIT Madras Announces Paper-wise Dates and Shift Details",
 "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0dFbWJDdmFxblpPYWRsUG5GZXltRUNmdmtqUWZUUlZkbXN5M3l1bVpuRjlUTDhULUNuaDhrTEROeVA3d0NIT1dOMTZ4QjBzS0JuTW5JcnNUVUFFNm9WSzR5VE5kcEJXM0R5TG04RlBWQWN6RXNYMFRvVHFqYVM5cHNEWVFMTm1QOWNVU19xZHNkNHd1eXZJUlFORHplM3ZSc1hCSDhGV1BQZjlvYldIaHhlVUFEVXFOQmhJaTNiYUgyYmxzZWVjY19GbHJ5cVRMTTR4RXhhbDnSAd4BQVVfeXFMTnphTTB0X3VncHc2d1RaSzY0UWFXNlRKS0w4ODB3bHp4TGZVR3RqNk5fN0F3c2V6MTZRQ2RmQlNyNDgzalBwUjJNbjU4REN5NzVGN29NSUhoQzNJdXlFOFFTTXYzWUNhbWEtMDlUS0pvR1M4Qm5kYWxlMGo4LWVFTTNkQjdTM2RPOHd3b21vRm53dGJ6QXU5M216by1zTnlLd1VHZFJLSFdGX0JteXVuNGRkWlFOVmN3dUI4d3J4eHpLWVYtVDFHRmFmWExYNzRTb0ItT3NFemtHaklqeDN3?oc=5",
@@ -6326,6 +6518,18 @@
 "kind": "exam-date",
 "date": "2026-12-15T05:08:27Z",
 "seen": "2026-12-22T14:45:12Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "1e5ab8115b89",
+"title": "GATE 2027 paper-wise exam dates announced; check complete schedule and timings here",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVm5Zc0NiN2JxSWlhR3p1OXN6a19uU1NSWERJVHJzWUw1UUtCUm1nRXZGUV8zbmEzbksteHdGdmZZVWFjNHNLcW5WQ0tCRmp6cGh6WDlxa3ItZzBrWlpTa09yLVlWNVdXaG1NUl85RkE0dHZPVEhSZTY3ZTNKMnh1NzQ2WFhnZDNwZFBXRXBMcnZCWms2QUgzRWlPRVhxLVd0bnB4LUQtZEV3T191VGN0eDVLeW5DNkl6Qy10TGVHRmc4ZldFaXRITnNVY05qemNF?oc=5",
+"source": "India Today",
+"exam": "gate",
+"kind": "exam-date",
+"date": "2026-12-15T04:43:32Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -6364,18 +6568,6 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": false
-},
-{
-"id": "d9cc116b9093",
-"title": "CUET PG 2027 Application Form releasing shortly; NTA issues advisory on Aadhaar, DigiLocker and category certificates",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOG1pRTRRTHhVNUNmUzl6Sm1qQ3VMbzZyMkk3Nk5DZmZYR19BcXdEUXlmN0RIeWpXS05Vc0J6SEkyMW9kN3daa2ZYSkZWWUlPbWF0OTYyU3A3RjhmQ3E2TkxNTnhNNEQ5NnlIT3QwUXVfQjRXR3VjSXp5UlNSR29aVWQwTHg5VU9HS1k2NXo2bWFXdkl5THVXbkVjclNyQjYwU2F2UjFRd05QNEJ0U084N0hGRFBoTDQ2RXhMRk1pOGdRWWd3ejBGc3FOSG9RaFNwbjFfNmVvOTk4d2h3VFZn0gHsAUFVX3lxTE9xMUdMQ2poSk9MUW90T0dpcDEtNkgxU3h4ZUxPdWlhQTRrallCcWZWLVdjWmJETVVLaGFHOGhRTFFDSkZ5S1lic1NYZTZxWUhxa3VpQWhTeW9JalJ2NElMWl9ORnV0clcyOWpyWlBUZlhZTWRaRzkyUFVfZXUtRkZjTk5WdENBZW8ySm5QV3hacTQzV1FleEhDRW1XNUpUX01kR2tncWJqSXdqeWl2dE5RSU5vS0xRbVRWdGJGVk5PR2E1ZWpEblZSTE9TWFQwSHR4dTlSaGlHM2xmWUlDVUhSVE1oSlRWbnFWcUVs?oc=5",
-"source": "EdexLive",
-"exam": "cuet-pg",
-"kind": "notification",
-"date": "2026-12-15T03:10:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": true
 },
 {
 "id": "7856bc98a9bb",
@@ -7062,6 +7254,18 @@
 "unconfirmed": true
 },
 {
+"id": "30b4d8b84dc8",
+"title": "CAT 2026 Final Answer Key Soon: 6 Questions Disputed; Will IIM Indore Drop or Change Answers?",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTEtRMDlMZ05wTDNUNHJlTnJ1d194NF9qa20zTFlETVFQbUM5RndPb242b3hpRHE4SE80VnZfUEh4QlNsM3BGaEdtZDh0aE53ZzNhbE92UlNHdWN3QmdLSjQyYlgtYW5Fa1ZqODlyaXdUcEhCT2pWV3ZsT2xGZGNOY1R4TW5zYVJXVTFqX2xNaWt5YlBseE5RdHNGYTNGVEEtLTR5a2xpaVA4QlJYN0dqd1ZyZ2ViYnhtUE42aWFER0JBVlVLMDJsUVNVQlA?oc=5",
+"source": "Shiksha.com",
+"exam": "cat",
+"kind": "answer-key",
+"date": "2026-12-13T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": true
+},
+{
 "id": "9c7829391482",
 "title": "RRB NTPC Graduate Admit Card 2026: Download CEN 06/2026 CBT Hall Ticket PDF at rrbdigialm.com – Link Here Shortly",
 "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYVEtOWRGX0ZFZHBDZGQ0c2hnWHFjLVJteDBFc0tEeTRsZ0IyYkpGZVJmUTEwLU5jbE95Q1ljTEhhTDZYWnRRUC1nSFg1VGRVellvWVJ5emVUWXQyaUMzc2t1d3JhUXFaMFo2VGt2OTlKY2ZBcUdkdWUwQUdEVGNIYjlRTnhTWGJBWkxlRVVDMTlDSndpRFhPS283VkJydkNfSExFc19VNHZ4TGthWF8yR1YwejVEWlYyZ3Y5RXRJcG1xQ1FGYjVjTDIxd1VJVTBmTGpDU3dreFRTUdIB4AFBVV95cUxQc291VE80UDROVGtQVFhZcFVZaUxFWlhCR3ZwOGJIYkVfd0NEWUUtZVFxVjVxWE9hdHBMdWc2b2ZZMlYwZHpBSFFBUWE3V1VyZ0dDV2xISHVIQTF2UkREMGQtaXEwYzFaVXUxNUZSUThsLXlSakYwLTR2eHpCQmp1Nloya2phYm1lVnhWOXNuTWJmV2pzb25lcjNoZDI2b3hxQmZjOG9KVENXUlVzby1hX1A0SmxsVGZybWRkTVoydmRGZVVlQ0pibUR1Q2dHaE8xNmc4cTZDQTc0UHVqYWxXOQ?oc=5",
@@ -7362,18 +7566,6 @@
 "unconfirmed": false
 },
 {
-"id": "7d9f28563a37",
-"title": "IBPS RRB PO Prelims Result 2026 Out at ibps.in; Mains Exam on December 20",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUXhyeUNMaW1Zdk5zOG56Y3lBQ0p3WUNBdGxQa2xaMUtTaGtGbkNCV2JEbDFpZFJrZ1Vya1cxdi1ZR01ob2FFMWw5dFFWdkdIY3ZYT1drNW9xZThUbVNYSXFTODdDYkQxUHlEdXBFVm9ub2Q0cjAwUTU1S29EcGg5V3lvNmZhX1JZVEM1QnlDR3A0UzkzejFMdGRtUDhPaVZtN05ocWtmSlVaSzNOd29WVWlzdURJNDk2SWRicTYtdEF4X2ZwMFRkbNIBzgFBVV95cUxNelVweEZRaEEydHFfODJsa3pKVjk5aHFQanYtWUMwM2R3RzRBV09FRGJqRzkxbjB2MVlnVXR2SUNWSWpsalk3NUd3VGkzOFltVU5YWmxhdXVXOXBEYW9SaXMtTlhUeC1aZEZtNGFTNnh1Y0VJLVRDVkdzdEtTRmFBRTBEcDJKaU85NWhDc3JHaXVhcW9EMEtqVlVHSXZMT2NidlV2czdWSl83OXVTdzZrTldVZzBIc0RxYndxa2NaclJPcGI4TUFsQ3h3VFNPQQ?oc=5",
-"source": "Times Now",
-"exam": "ibps-rrb",
-"kind": "result",
-"date": "2026-12-12T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
 "id": "bc640cd35590",
 "title": "IIT Madras Extends GATE 2027 Exam Schedule From 4 To 6 Days: Here's Why",
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcUVPbkhmNDNCelRPQWR0YUhRNlVBaEhqaUJFYXZzelE5YWNrWHRmdS1ET2Ytc1d0dmRUNWJLUWpSYzRNSlhxZzVySlV3QmJ1ejNVSTdSOElxVWNKU1dHQ2Y4OTEwQnh6LTZVQ1BtZXZUWTA0MG5saUwyVWhsa0tNUTRDRmMzR2o4a2lnQ1BRb21qc2tiNzVQY091SDd5UkREaDhCMklGY0JfWU95?oc=5",
@@ -7650,14 +7842,14 @@
 "unconfirmed": false
 },
 {
-"id": "da11687ace80",
-"title": "IBPS RRB PO Prelims Cut Off 2026: Check Category-Wise Qualifying Marks",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KcmpwWGNMT1BzbVVaQ2kwQ21SVjJfLVl5RUlaNGdJcjdSOFVWb21TLXZTY1I5eGhkZER0R3ZWNVlaclRtMmdfQUtTWjAwNVh1S1Q4Z3NzeldsWnRkajhQMXJSaDNxZXdCTVY0Q19mdXdCYnBQakktc1dtS0w?oc=5",
-"source": "KollegeApply News",
-"exam": "ibps-rrb",
-"kind": "cut-off",
-"date": "2026-12-12T06:15:14Z",
-"seen": "2026-12-22T14:45:12Z",
+"id": "35b2c1b2512e",
+"title": "CSIR UGC NET december 2026 admit card out at csirnet.nta.nic.in: Direct link to download hall ticket here",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV1B0NUE2TjhRQkttZGtZZnVIQVR0dlg3RElnQzBqSnV0elZCSDNwdGlUX21PckRXVXpqNWtoT1gyRDd6RXB5Y09OeHo5cTF3Uk9EbWRNR0hqWHp4VTJnS1gzREVJTk1VUlZnd0VBRnFoOTZORXRKNUp0OHNEYkpOb2FIb0hiLTFSNWxianlpaFFENjc2bHBXTXVsblh4anp5SEljdGN5dnNOOW9HYlhpanBEQk9wY19MTGZLUWppRE1SUEkzeEE5Si1Ya0FZSXJyaDliTVV0N3MwajM0MndCLUxmZG5LbnlfcEE?oc=5",
+"source": "India Today",
+"exam": "ugc-net",
+"kind": "admit-card",
+"date": "2026-12-12T05:39:06Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -7770,16 +7962,52 @@
 "unconfirmed": false
 },
 {
-"id": "7bb4675e2b2a",
-"title": "RRB NTPC Graduate City Intimation Slip 2026 on December 13; Check CBT 1 Exam Dates & Aadhaar Guidelines",
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU0hkM3drNkphNEpWZzBmSXpySEROMElzWWNUTFNHUzBlRldmOWl3Mk9kZlVxMEhIS3NueEZKS2d1UG9SSmc4UVFoYnRaUDB4TnY1MkF1a1RGYk9vZU1JT0k2eTFqQUtScmg2NXBocmRjTjFqOWRicUk1cEFqVkt6SU93WkttSjZzUHZMNmVyUHhFcDVIaDRYa21mUjhMR0FOel9vWGV2U0N4dldRREY1eUhseXdsZGxMSGZaTHdmU2dQQUViZE1DSjJXN19xLVdYVFJ5c3Q4V2xzWUN6bV9vNGxKWFFDM0l3UmFLb1FR?oc=5",
-"source": "Shiksha.com",
+"id": "ab63aa56853a",
+"title": "RRB NTPC Graduate City Intimation Slip 2026 Releasing December 13; Download City Details PDF at rrb.digialm.com",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSTBQa2pLczFNMDhwSkpFVVlOV3U2dHRXY2t5SkhUeVEtM09nNTQyX2Z3SVYtRWlXcFM5bzNPMU5aSUtsa3ZPMi1BYWhySVRBeG9KbnB0d2NlNGFhSkRGWHJvaDJhVW5kLTJhbU9WUnVNak4zWmtUWmlXTzh6YXNFS2puTXRJb0NGZ1VOdFBuZU9QdnJaSnFMa1B2Ui1YQ0R1cXNoRFZROTlwN2dvc3lZUXpYSENMSERqUkRPNFRBeFhVdEE5bVE0eTNvSHRzd1U2QTVZVWhtN1NaQ1Jh0gHjAUFVX3lxTE1yRUxxV1dfMjNDZDVRQjZFNmdLMW40VTllVUZNVlltdlg3MmdpVkpRbDlpeGF6N28yTHFxdzBweE95MmF5UFlNX0pkQWpHak9VT3VmRk82bHRHak1zNEllRVFQUU5YdUs5ejRBS2NpNGpZV2M2dmoxV2F0Yml2SXhteDdIdUZDMUV5akh2YllGSk5jSEh5d3d4cWNMcURBN0FvVkplRC1oSm1VODF2UEdJbDVpaW9VQ0hyczRXTlJYRlZnaEdPd0N1aFhxZmVnUjBUQUE4LWVZU1U0UXhzd0I2UWRB?oc=5",
+"source": "Jagran Josh",
 "exam": "rrb-ntpc",
 "kind": "admit-card",
 "date": "2026-12-11T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
+},
+{
+"id": "11322cce5777",
+"title": "Aligarh Muslim University Admission Through CUET 2027: Registration, UG Counselling Schedule",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHdhLUhzbkx1cDRVY2RlYkFnXzQ2U0c0UEFwVE9DakM2QUdWZ0JQcmFKajZfdTN6aXJZd3ZQamJlcWc4S2s5UmRxWm1DQU81WXFYMkYwMjZNUHNwUnJFOE5jX1hLX1lPQXljTW9fZ1pyYXBWSlpBR3FmMndYYnNld2RteUpHZ2ZD?oc=5",
+"source": "Shiksha.com",
+"exam": "cuet-ug",
+"kind": "notification",
+"date": "2026-12-11T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "e9cd02f14f2f",
+"title": "University of Hyderabad Admission Through CUET 2027: UG Counselling Registration Link & Schedule",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnpmb3JFczlKSXkzSXJZMDJ1V25HLVBIbHB5ZXBzT2xxMjNLTkJyS2pkQ29Ec3FqUEpLajJIa0ppamFLclQ5UmRBNmxMTDJmQjRoRmxmSWxmM1NwYXQ3eW80MkxTY1RvRWpleHoyWWp2MlVzcFo3UTZHSk5NSFhHbnF5d0dfY19HTjcwazktZGtRb0I1ejNBZVJvbVI4NFlGVjln?oc=5",
+"source": "Shiksha.com",
+"exam": "cuet-ug",
+"kind": "notification",
+"date": "2026-12-11T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "a346d47ce7f0",
+"title": "CLAT 2027 Cut-Off for EWS Category: Expected Cutoff Based on the previous Years",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NOVdRUldhT1hKcDNCS1FzclNKbWZXT1ZiM2JxSFQzamh1cENYbENLczdLbFRGNnE3dDB6dnlqeHRxa1kzMWxMRHNXQnlmV1lqM2tOOXEtaVJabkxYSDlkQmlGaXBiUFFaRllRdVdjZmtxVkl4d2Fyc3pR?oc=5",
+"source": "Careers360",
+"exam": "clat",
+"kind": "cut-off",
+"date": "2026-12-11T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": true
 },
 {
 "id": "c23c5279869e",
@@ -7794,18 +8022,6 @@
 "unconfirmed": false
 },
 {
-"id": "49c798fc140a",
-"title": "Will CLAT 2027 Cut-Off Go High? Expected Rise in Marks Across NLUs",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LSWo0aTJVVkszU0dkdXlxR05lejVRdlpRNXdSVHBmdmZNd2pzLV9PVTN5WWc4eU53NXlkQ0RIRDdRMHJCVjRRZmtYaFBhMU5FVHhMMi1SV2czSlB2TUNBNURRNXdENjVCTTFPNjNCYTA0Vms4?oc=5",
-"source": "Careers360",
-"exam": "clat",
-"kind": "cut-off",
-"date": "2026-12-11T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
-"official": false,
-"unconfirmed": true
-},
-{
 "id": "2393b9a104d7",
 "title": "Jharkhand HC restores FRO, ACF recruitment, orders state to proceed with appointments of successful JPSC",
 "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZm15WTVWWmxWdk96N1lvdFM2UXYtbDM3eVlIRnoxMzJpWm5EWUY1R3IwdThVNVVna2wyOFk1YWJaZFVyWXA1NmtRTTVrUzREZTZ1eTR1dWhUdUJ4WHRGZW9NN3ctNzc4a2dBeEhOU19Qa05qazhtdUp4anFfTDEtZVhmbnFXYUwtcWVOdHFXMDlZX1I5VFpEZEhDQVU1S21ydDJYd1Q5bmVJUF8yV3pLWmNPcVJPWDVlbjV4Tjh4OVBETVhmUVFLRGtQQ3QxRDhOcFVRbU9HOUlwLXd1Qk9TbEU1LUl6bTB1aEZlRnJjQW41VTFYa1RvemZwYWZNNXBqMGJheUwwMXdHVjRTSGRBekhuUFF3VXphMWfSAZ8CQVVfeXFMTzl1YkFsNElGOUZQV3lUWjVjNjVYS3Q5QzBsWWJxNUNTcXVVUjdFLWdzX1c2Y3diM3NPQVhJOTRneXd0NkczZ3pSeWhSVkYwRS16X0wzS3pkbldKMFhTT1ZLMWZadmY2ZmVOUk5tM0NBN204bTRjYlktNkRGVFZ6dmNzbDM1RnNaMUlUYXNxZmpOblNhY0dLcmJ4ZVVLQjlQdEplWU1idHd0bjNIZTlLMG1UeVBZZ0ZaM2lOa185aFQyTjUtQTRpNDI3aGRaOGVpcmpoaThTOGRnVVpJUEpJbG9ZdkpoanJqQ1VmaUNxUzNEVGw3VE5kTk9nYWZPRF9DWU5JQ195ajBoS0tUX1NpQ0hNanRGV2pCeXhNSXc1QTA?oc=5",
@@ -7816,18 +8032,6 @@
 "seen": "2026-12-22T15:06:18Z",
 "official": false,
 "unconfirmed": false
-},
-{
-"id": "4d0556e1aa39",
-"title": "CLAT 2027 Cut-Off for SC Category: Expected Cutoff Based on the previous Years",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xMVVsb1ZLVE1WeHdMSC1rQW1Hd3JYOU9pSUl4cEl0QjlkaHkyVVZUanhVRDRHTG1ZWTNNeVNzbklWXzRyOUc4RmlnMmhEYXNENF9fYUkweHlBOEpHV0lBbFNQVGFKbFVydHNvUA?oc=5",
-"source": "Careers360",
-"exam": "clat",
-"kind": "cut-off",
-"date": "2026-12-11T08:00:00Z",
-"seen": "2026-12-22T14:58:49Z",
-"official": false,
-"unconfirmed": true
 },
 {
 "id": "278f44e32c0c",
@@ -8166,18 +8370,6 @@
 "unconfirmed": false
 },
 {
-"id": "5f002eb2e646",
-"title": "CLAT 2027 Marks vs NLU (LIVE): Based on Answer Key and Rank Conversion",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SUEhLeFNCV2ZXZ0x1dk1kVnp4R1hxMm1CQ0t3cE5mdEwtMXN4MFd3dnJib3l0eHR4d0hFWk11VW5neEZibE1UN2M2VDFYdWhZOGxCVUs4aEZOUjJLOUpCREEzOHBoT3RBMWNzcElXTmFuR09GU2VYMmU4QQ?oc=5",
-"source": "Careers360",
-"exam": "clat",
-"kind": "answer-key",
-"date": "2026-12-11T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
 "id": "b9a275bf7038",
 "title": "Maharashtra Recruitment & Exam Reform 2026: Anti-Paper Leak Bill Cleared; UPSC-Style MPSC Calendar & 16,717 Jobs Announced",
 "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNEh6b0ZXSFI4aHo4LWkxV3F0UGFIaGhlUDFWVmFRY0lCdkVTNUVGVG10SWtTNU5uWG9UblNoaC1temxGWTFkSzViVGN6MllCR1UyeHluMTUyU0ZVWWpBa1ljUWdEQkhIQUdBd3dveTQyaDdsVjc1OVd0cHJ0eS1XUXpXVDJUWmtjZlpuR2JYZUNPcmM1dDV3TWVaQVFUS1dyZGZDOXZBUkNPOVJsVUZKNVhzbWMzOVNtSzFEcjNfZDFxQ1RHZWFRRlV6d2gyLXhhSVlSbTYyQkh4TEpINXpWZmhCZmVqZmJ1NVHSAfABQVVfeXFMTlMtbWtOUGc1bmJvN3ZpNTNIWkFnTGZKd1BwTDRkajcwV1YyeFBrMnlVczFZdEh6WnZ4MmNYZ3NhWnlHOHJza0dfVXAtVGIzcjVaR1YwSEU5c0lzQldfZ0E4UXVwOE1qUkRBWTZfYXdWc3RLN3ByRXhRVTJYVDMyb1pfOHpYM3FJOHZZdDlIamhHQkExWW9YRmZya0NqZUoxS1luSHlkR0FwVEVBOHR1a3ZEUWhkY3dkeWR6ZW9yXzlXUXg5N3BYc0dQOHRVTEd5Sjg4UWYxMnFLcW1TaWdKaUkwTVFhQzltTDVLODItRVUw?oc=5",
@@ -8380,6 +8572,30 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": false
+},
+{
+"id": "3c27b9f98cfc",
+"title": "CUET Merit List 2027: Get Direct Link to Download Rank List for DU, BHU, JNU",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQSTFlSUFCbmVIRE83RDh1bkJwZkFVUGs1V2docUItNXkwc25RcFltY0VoRUg0QVhOSEU3WDNaakZnc3QwaEp0U21temIxa3NVbUF1eWM4RU1MNkJyazBsWWlGOU00V0JzQjlsQXZFc00wTXVnU1gtNWtn?oc=5",
+"source": "Shiksha.com",
+"exam": "cuet-ug",
+"kind": "result",
+"date": "2026-12-10T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "3d4a2a97dc1e",
+"title": "APGCL Junior Manager Admit Card 2026 at apsc.nic.in: Download Hall Ticket PDF Link soon",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSlZhalFsYTNldXllUmxwczl4UDJKbWFETmpLcWI3UkxWcFpIUkZteHBjWEZiRmIwY2VhY1M3UENmZTZzZmdoeHZYLVE5RE1rNzRGZjRuaVBKWURHdERqMWU3TUZYSU5jOTV3TFI5VUdyWmZ1NXF2eUJZS0hITDRrSlYtUDhyWlJlX0VsYnUzZFBUUjBOZm9wZkhxUE91NENXX3pVSWJrelRxZjVqbnF5bFRFQlUxNGVRUG1JUFZ2Ri1pc0JIQlEw0gHOAUFVX3lxTE9xYjJscHhUZHVXQ29fLXhuZzEyTExQaWcwaS1iOVQ0RUtNX2FuTnBaUmhidEtsenZvN1JVUERIWFNnb2UwZ3VNQjRKaWQ2TmxHZjBTWkNZcXFpeXhjSXk4dUFIZzBXT0loYXFhR3lZQnFtdkRkMkJYOHhmRUFYXzNacHQwRGFNN3lFa2JFTzRzcTJzaUFSVnVpMU44UktObVBSLTVBYWgtaDA5ZnVraDEzZTZZNzhYcE1XQjRjMlFJZzlYVzU4aXMyYW8zaFB3?oc=5",
+"source": "Jagran Josh",
+"exam": "apsc-cce",
+"kind": "admit-card",
+"date": "2026-12-10T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": true
 },
 {
 "id": "9fe2bb73ff08",
@@ -9030,6 +9246,30 @@
 "unconfirmed": false
 },
 {
+"id": "949114c2ecf3",
+"title": "Agniveer Recruitment 2026: Uttarakhand youths seek additional merit lists, raise vacancy concerns",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaDVYb01McmlITGJlUFp4QWlmbzFJaGdfRUYtaDVNZmlDV1FQQ1M1Mlo3b2pGTzVyc0pJRTZDcXJZUHBXY09mT1J3WWRBNVBKVURKLVFQalAtVWRVcGJ3Wk9LOW5iTlotWThJRTlvMF90SXEzdXotUFFRenpiLXlWYVFLa0lRMWN0SDdiRWVTa0hwWDVIcVpUeGpQbDVCWlVJdkdudWJoT0F1UFI0Skp4bGFB0gG3AUFVX3lxTE1LOHBLOU93d1JsZGJWZ2dVMFBWWWJDSG9OdXlXSElzcGpHeXZuVW03M2FrdGFzRGdMVUdranFMdlFZengtOGpFOXVxc25IcWpXM0d4cGZRXzdvOU1WX1FjZUJ1YlVXbXhMeHlNcTJoWUdlakYyc2NOY3V0Y25ySkNlSFZ2aTN6cVY3SWtZTkMtZ0o3Q3ducHdNSXFQVVNZeERGUl9TQThlR0xlY0p2aGZPTXBMb3RGNA?oc=5",
+"source": "Careers360",
+"exam": "agniveer",
+"kind": "result",
+"date": "2026-12-09T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "23877d9df946",
+"title": "CUET UG 2027 Datesheet for Commerce: Check Subject-wise Exam Dates, Slots and Timing",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVRyMEtONjR2NlJPWEdVY2NwUGd3c0NhM21EbHRaQ3VwcVFsU05rN2tYbnBzR3lmczNFa0xFaG1hSjd6ZzVmZVlMZVB0RU5SNEJqTFZYa09lSnF4b0ZIbnZYQ3VwN044ZlhjU0dDejNpdWUxTUJPa1lMNTlDbGQxSzlQRnBSdW1HR0VweXVR?oc=5",
+"source": "Shiksha.com",
+"exam": "cuet-ug",
+"kind": "exam-date",
+"date": "2026-12-09T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "36694f193efe",
 "title": "Jharkhand High Court quashes govt order cancelling JPSC forest officer recruitment, directs appointments",
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVGRwaDV5MEt6V2tFbXJYcjk3YnVWcExQSTBSNEJNQURfWnhST0xURHJXeERfSTJoZU91RGJxaVJ5MmxaR0xlVWpEdzRBZWpqT0xRSWFNNXRiblU0LWh5Mk5mTEEzQVFoWXR5M3RfSWg3a01YZ3RMcUR4TDl2ZGYyYlhxY0tVZXRhYnZOUms5Z0VGRVdFQWxSRXhoUnB4MTFvNHpadlNkRndJak5yRHZhQW1PQWtqdHZYbjkyVmc0NDRYTEhxU3BUSUZR0gHPAUFVX3lxTFBLZnhiV1FUNVlPWWkydEFTOENYYjdOVGUxVkpwQ0paZmFZUHBGd3A5QXNxYnZpMWRZbFJTTkJockY3S1ZRZ2kzdndfRHhWUlJMSjJjQVd4ZTl0OVlGRTFuSWxfVUYzUU1PSTVhMDlPQm1jVEUwQk5ReVlYMW5aMk9jQ1JURzdfV3BGa01ET3VLXzdRTnFpSnZLQkMydlp0NndsYmdmcHdCWEhFakpLWGdiZ05DRmNWMXlpOElMWUxudng4T3VDS0tEVllldTBiUQ?oc=5",
@@ -9220,30 +9460,6 @@
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
 "unconfirmed": false
-},
-{
-"id": "e6ae387a7873",
-"title": "GATE 2027 Subject-Wise Exam Schedule: Check expected time, branch-wise exam dates, how to download PDF, sh",
-"url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQbHcyYV91eGg1eVc1czF3NC1UWHN0UlFOczR5ak11dWdOQXdqelNpVGpCQjRrUWgxeTJxZUpYMGdGRWFXTU1lM2dZWW0tT0F3cDY0bWtUal9YM3MwbHFHYk5qRWw3ZmozRzJrQXFqeHZhZ1o0SXhKTnRteHA2YXpITGFtRlVreDRyMkZsREM3OEQxaTZfRElmWGQtbG9scG1DanpWc3BvZnRhVzNWeXN0eGw0dENpMEtzV0hHQzg3UVhFTUp2RjRBRGdRU1dRQ05yOENqMndFdnZuWVdzVF9HN3NMNVBNV2Z2dV85YXlfcklncnJNc2xjTkNzcDU0Mm9Vc2VMUjBqNWZna2VFOFdHRnVYUTQwRzVJNURZOWJTUTIzQV9KeEZ3XzkyRTBRY0JBWTMyRNIBugJBVV95cUxPN3FrR3RURUNmTFBYaWd6RTRiVlp5T3ktaFVscGdnaG5qeklDMm5mMGZrSEd6MU5qckxDa1I0bUdROU54STk4LV9VbFc0eEhOSEc0YmdzZ2NwNjhsaGxQcFlxVDB6TXFVSFJLckt5ZWppVjZlY2dPeUdic2Z6NC0yUmZJaV83cTJRZVJWOE94TFJ3RjF2VFZtelJDbjBwcFpyWUM0eTMxQnpUSVFPQXNGUDdkcWt1cm80a2lubFA3MElVVWVzLTFvcXBDdDQ2aTlrbzdfUVFsYzBid3R5Q2RhcGR6WWs1dzNMY3BXYjNOU1ZXMHdTd2IxWmd2NFBaZ2xmTUh6TnkyZXFMUWxDOF9qLWVzMWJzNVhNaHZiWkI1dlRsc2V5djdpVjRMUlRzbTNqWWFYVk4xZlU1QQ?oc=5",
-"source": "The Economic Times",
-"exam": "gate",
-"kind": "exam-date",
-"date": "2026-12-09T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": true
-},
-{
-"id": "3393cc34fa2f",
-"title": "GATE 2027 exam schedule: Subject-wise dates likely soon as IIT Madras scrutiny extension pushes the paper-wise exam datesheet into mid-December",
-"url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQN2ZTYTFpRVBMMVpzOExuQnJjWFFxZWdsLTRDZVhBSTh3VGFwY0hGbnJCc21KSVRjb3VlVDN5QWQ5R0ZBQnp2SFVpR0pVNUV5V2g0dWdsc240d2JwcC1oZkhWeXNVVHExdWJIUjJ2cU1QdF8tN3pjN0hBZGdMRUZUMHhpbFY1Ykg2QlRKaHF6Y2dqb05fXzRvQVBXWGNfSE1HRVhiSTlUSUNfT20zSWlRbDI5clgtamY3dWpPMU1fdHhKUWdYa3oyTk1IYVhkRmpnU09VZHVVTjNPYnB1eEdDYUNWcU9vVDlVZm1qb19Oa0F4ZHdZczhwSENTZ2hfU0dINExYZjQwNlB2aGxJVFhXdXotQzFtSzNfdHVTOWdqNE1RQkZ1Y0J3UWNEbnhPUQ?oc=5",
-"source": "Education Times",
-"exam": "gate",
-"kind": "exam-date",
-"date": "2026-12-09T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": true
 },
 {
 "id": "6d878bd4ca6d",
@@ -9690,6 +9906,30 @@
 "unconfirmed": false
 },
 {
+"id": "ab80992645b1",
+"title": "CUET BCA Application Form 2027: Check Registration Date, Fees & How to Apply",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xdGdSckdqc0dUT2tGeFZwS2pVUXJPWExIRkR6TUxMX21TZ1NEbm5kZXlkeWdxdHhtNjJtb0dsdzFaSGwtY3dXenR1OW91b214bEttSUUtaS1ITURqVkJhX2xoclZNWFhZMkZUckdmSDRWWFZlRmc?oc=5",
+"source": "Shiksha.com",
+"exam": "cuet-ug",
+"kind": "notification",
+"date": "2026-12-08T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "eeb5898e2f50",
+"title": "UGC NET December 2026 Admit Card OUT: Download Hall ticket PDF at ugcnet.nta.nic.in",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0lSeGlLZ1NqSjdVMUVHZzlZa1loYTg5akozd09mQWdsQm4wbnE5RGN2WU5VXzhablI3MkdKMS0tMUUyMDQ5Q0VEbXpKU0RIa3V5UlMxZUlOTTEzeGtuLWFHMnJEYkcxU0lmbkcxMFMxS3FhUjRxQjRkeDV1OGtCenVzZ29zdjhyTHpsQ0s0TWdXSHZPQW1Eb1VCdVpNRERmNThLblhkcmE4ZFlLX0lSWlh2VUJXdlZXcGFUcjY5VDdEQ0VYNlhWeFo0ONIB0gFBVV95cUxNMGg1bDBWeldSUDZfT3ZVVlctc19tTGJGZkJpNjh4eFA3blIyVUNGenVaUFhSWmZyQ3NvQTAtdUJKUXVBVFdnVE9Da1RQRmotVnhQSUk5SXdkdUlMRjRLemozWTFwVWpjUmw2d2x5Nldsb29yd1NLMFlzbnF1dkNjSUpZbkxqRlNndVVFZE5hdTBqUDdzWDc1blNBTXRwSmliWlBvLUQ1dmZ1ZVBfMXROcGZlZXQyVmRKWXRfU2M5WEVsX0xKU2pzWnlRcUsyYzhkaFE?oc=5",
+"source": "Jagran Josh",
+"exam": "ugc-net",
+"kind": "admit-card",
+"date": "2026-12-08T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "afb3ab0a71df",
 "title": "IIM Indore CAT answer key 2026 challenge facility opens; submit objections by Dec 10",
 "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONllUcUNNUnNCNG1vV01WTnh5VkdhYUFYTS1Ka3NJNlYyc1d5MEFzcDN2TEd2Zno0TlBWUHdyN3VET0ZTTWxLeVBOV3BlUXppM1pwT1Fab0t5cEFIRlp0WTRVcWtuQ1JBTDdnNGUxWFVtUVQxTjg4aW1zc0xVT0NWVG8weTVGcGZhcW5pS2dvTlhoTDVJeWNDdTFOdno2TTU0QjZud09mWU13MEgwZzdhai12R1JhNmJKZEtxNHZLWTFNNHVOTklabHl1R3RZNUh2M2lKajFxbXY4SXBrVnBScdIB5gFBVV95cUxNWE95dmVuMkJjdlVIVV9xZGN0ckc3cGx5NzdJamE3dUlZUnI3OXprLW40OXZLbVRlMUN0WjJkVHBPbXpRTUFlWEpPNDl2bVhoUHh3a0Jtc3QxYUsxclV2VENzTGpRWWVuRVVZblJjd3NDUTA4XzFWUHdTTW1TQzJldDg3Xy1UVFo0LWdzTnlPQ2xBNVdEeE1heFFFSDl5N3lHZ09jYXRBa3UtYi1uVGlVRmNHQ2pNdGYteTJ0VDY5REw5UDF1RkN1ekcyWWNJQTktNFMybFJnUmJCZXRqSHY2WUJRbjYtQQ?oc=5",
@@ -9996,42 +10236,6 @@
 "source": "Shiksha.com",
 "exam": "cuet-ug",
 "kind": "notification",
-"date": "2026-12-08T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "1a39ab30ab0d",
-"title": "CUET BTech, Integrated MTech Application Form 2027: Check Registration Date, Fees & How to Apply",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1VVQWNLZ0hZSEtGUW94LXZuLWM1ejFoVWpxS2FwNzZKd0dxWFRZSUI5N3VYQTNmT2h0SVZmWDJFcG1RMHFWbUJnQ2Q1eklHQmd3YUQtWFZxM0l0cGtEYXZaV1VaMEhOV1Qwa0xBVl9nQm1LR1dmOXlIcVZvMDdDakZCTEY2M01wOHRISWJR?oc=5",
-"source": "Shiksha.com",
-"exam": "cuet-ug",
-"kind": "notification",
-"date": "2026-12-08T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "790771897779",
-"title": "CUET B Voc, Integrated BSc BEd Application Form 2027: Check Registration Date, Fees & How to Apply",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVgxcWxhSHNPZWJhRG1DV0h2VDloMktlczlqUzY1Q09NZWZCZEV2RjY5TFAyaHl6SmRYTURfaUpDbU1nRnp3SGZreWFLcjc5QXRRYlQ4b01CZ1RXSlN6N1lsOVhpMENXemduS2dHMW1TWnViTzFqUjZkV05EbU94Ull1ZkZPRVdWMTdfQTdqR0k?oc=5",
-"source": "Shiksha.com",
-"exam": "cuet-ug",
-"kind": "notification",
-"date": "2026-12-08T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "9533cc408856",
-"title": "CUET BCom, Integrated MCom Exam Dates 2027: Check Registration, Admit Card & Result Dates",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NZmxTODhwQ1FsUkRfbnYta0NMVWhPQXoxRkdSckpSbUQxN0pmTEVuQU8tbVBFdF9wcVZyTGxWWjhWVVExaGhiMXZjUHJVS1phdE5jemVMUGs5cUV6QzkxOWNtRktxZ29lVHZuNmZMcUpCNGZpWXJvUDZsbVNfdw?oc=5",
-"source": "Shiksha.com",
-"exam": "cuet-ug",
-"kind": "admit-card",
 "date": "2026-12-08T08:00:00Z",
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
@@ -10374,40 +10578,28 @@
 "unconfirmed": false
 },
 {
-"id": "f1a8af692f1e",
-"title": "UGC NET Dec Admit Card 2026 TODAY @ugcnet.nta.nic.in; Link to be Activated Shortly",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbElYdmdiamhZcHhjOENFYVlXRVdTdXR3VFNuNmJoam5ta0IwbGFtalk1RUhtdVNzdGdQX0dQcHFmQ3VhWjV4REpfcnE3WkxzQTdqUjhRRmVnOG1KN0tLckhTNHBLclJ6YzNXbkNlNkpFelFRLXFkZU5Fd0ZGRXZsS3lkX0pIVUtDNExKd01jLURWaFgxZGtneFh5VU9IaW1oZEJSNXp4el9SQWtKQ202aXJucGdFaHhPU1BVUmhwaTV1aHZRS3ZwSGdTU2pvdVdsZGg4?oc=5",
-"source": "Shiksha.com",
+"id": "04a3ee77ce28",
+"title": "UGC NET December 2026: NTA opens exam city change facility, check process",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa00tLWtkd2MwZHVnNXp1T2liQXRkVzlid0Q4M3h2QnVzSDhXQWlFX0Z1YWdtdkNLRFlFaUY0N1J6WnB3LWRqTXFBS2x1bV9FdFhGS0g5UzQ2ZmhwVGlpWkFoaUVmbVMzaGlwaVFXSWV0ZFBsRU1yYjJsaHh3MlJYa0VFaEMxOTFiNlZzUWl2S09DQlJyZEFNZ2JTMFl1eDN0V2hsS0JKc1JxRXZ5RmgxcVBxTldRTDRWR3NhTC1SbnFIeFVDajNTZTB1bGxQN0Z3cXc2TnhiV0hLR2PSAeABQVVfeXFMT1pwakMxZmQ5NGtWSDhEcTdReS1Dd0dtSWJiM3hfS1p6MUpKOHZSOVJ6QWdMVldMU2NYbXRsQmhXcEJyZ05LdEpGWlNuZXdyd0lSWE9lT1UzUXRjdmJnQjdtdFpCZ2VLNndOdTgxQ3ZFUlJzTGNXZWREdm03UHZlWFE0c0NNOG5QVTNSTmZBTTdHZHd0MHM2U3oxZ3VCVmY2MTdLNVBpUnBCY2V6dW9nWUdpUDR2R2hvTFg2akdtakpJbFhDZlk0bkdlaGtQbG1QeDZXSDN3TXktanFZRzUzTzU?oc=5",
+"source": "Business Standard",
 "exam": "ugc-net",
-"kind": "admit-card",
+"kind": "exam-date",
 "date": "2026-12-07T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
-"unconfirmed": true
+"unconfirmed": false
 },
 {
-"id": "a5f833fa2d93",
-"title": "UGC NET Admit Card December 2026 download link shortly at ugcnet.nta.nic.in; key instructions to remember",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVHo5ajVoc2pOSXlOZkR4aXJEQjJZOHZUU0NtRkh4cnd4N2VCSkJfbzFLREVSREFvNlBOU3NxNnpoTUt5OVBZZERKVFNRekpuY2dONzN6dWJfNkVLcVFwVnhXQ1JKYURlVmF6akE3bEQwQkF3MDh6c3Q0ekxjMWxSeUxGOEhkZzBBZ1VMd3JPLVZUMXB0S0dSWUhhSjY5Tk9SVzduUmRhc0ZKOU4tZ25kcUxmQWUwSE42Nl9HUWE0ZFkybG5xX1lsaHc3NU7SAdoBQVVfeXFMT1QxWFJ3U21fSl84cDhrY0J1b3hSanlIdklEREtFcU9pc281RFZteGlqZl9XaEs5R2puc1FsVWM5QWFkTldqYndIaEVqR3U0OERKcURUVmlYZnpqX2QyWGwxWkhBODVYSV9seUhudVlOcVF2dTctM2YycmRQUjdud3BMa1ZXdWhvMzA0UllGajFmZHpONXdSZVRBUGNIdGNKUlZLaTJVd3RaT255UEE0SUJldVRtRjdXTXpTUWxEdkJFQlpIWFZsUFR0MjdTc3JFZWN5UmpPYy1waVE?oc=5",
-"source": "EdexLive",
-"exam": "ugc-net",
-"kind": "admit-card",
+"id": "14e5317c7408",
+"title": "RPSC RAS Prelims Model Answer Key 2026 Out - Download G.K. & G.S. Answer Key PDF",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFR5d0hIcWdmSnhSUWZWbEE1Zjc0LTluejUwbDVhTUdtSmdpUEtPSWR0LTJFMTUyMkRhVkxTSVk0TWFZaXRUNTNmUUZaazdPMEJLaWt1VTlKR0xjdlpMOFdiRW9ELUtfZzB2b0lMWWVxdUl3Vml2SHBsQlBINVg2Q3BGRU4xSVVTNUpUUA?oc=5",
+"source": "FreeJobAlert.Com",
+"exam": "rpsc-ras",
+"kind": "answer-key",
 "date": "2026-12-07T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
-"unconfirmed": true
-},
-{
-"id": "483b2f1a3fe2",
-"title": "UGC NET Admit Card 2026 to be released today @ugcnet.nta.nic.in; Check the details here",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1NPU3lXVlFwVWVtWHlnWGk0UXRxX2JxYTFFVmZidXFqMzJ0clRUbmU5QVhwWUZGT0s3b29fYnZucDZzLTNYcWxDZWJ2UFdQaEx5MEF1Z0lYQk1keVdVMTBYQURzOWpqd0lRTXhsWTVRdXlkcEEwWnNlaU1FQ3pyUktlaWJMM1JpOGxsY08xcGxfNFJwOGZONXVpT0ZoV3VjcHFTbTJQM2RGcjMtYXduaDl1UFFNX1JmVUVsMDhhYkgzMzlwcFZxMTNOSFREb3ZlUWtaNEJScHN1ZGpMUy130gHkAUFVX3lxTFBJV3JQTVZTWVptOGVyQXdQVnBlQjhxTTRaYzRWbGE0anNuUlB1WUZ3dmhfeUxabkZialJXeXRkYk81NFNkVlhQNk05T3AtOXBWdEdGbmc2eVNvYW52a3BIaDJraFJtckFKdGdCWTIzajFoTkxrU3RqVUVaVTJtQ0JEQjI3S0Rtd2J5b2psclE2cExLb3lsZUZTUWtYZFdUNndQZTVFUVFxT01hRks5RHNIRGZGM0ptcmdvN0lwYXJzbEZJbWFUcGVSaENNV0Y1ZnVzVGYxN2pzY015eDNwRVV3X3Z0QQ?oc=5",
-"source": "Moneycontrol.com",
-"exam": "ugc-net",
-"kind": "admit-card",
-"date": "2026-12-07T08:00:00Z",
-"seen": "2026-12-22T14:58:49Z",
-"official": false,
-"unconfirmed": true
+"unconfirmed": false
 },
 {
 "id": "370e5c2d0aa9",
@@ -10584,30 +10776,6 @@
 "source": "Shiksha.com",
 "exam": "neet-pg",
 "kind": "exam-date",
-"date": "2026-12-07T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "ec6511e1e3da",
-"title": "Will CUET UG 2027 Registration Be Delayed? What We Know So Far",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQkFERGNZOWdGdUJSVWcyU3RpR1U3N0Q0NmxmT254Sk5PT3l6SkR2SGQ4eEFlbFNCNXRKeVo4ejlndG5vQVFvZkhMOWcyOWJjT2Q5Q2NINDFkeUFWYl8zUzNDYjNmMlNyTEU1RHdtUjVNekRORHpDSmVDcE5TQTFEbEtON3ZtNHZDcks0cy1TbGZ6cnozWUx1VV9yYWFWVGF6OWtETklCamlodFFFeGtJWnlR?oc=5",
-"source": "Shiksha.com",
-"exam": "cuet-ug",
-"kind": "notification",
-"date": "2026-12-07T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "034e60a10e54",
-"title": "Low Score in CUET 2027? Check Passing Marks and Cutoff",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdkNjaDlZckNONUJIdFpfdmVHU3ZKNXZSOW5zZ1Q1MGJIaXR5b1pKUEtyOVhRQTBVazRVemowdDhQcENfS25SVTBYOWZIVkQyWkg5QVRmVEtzVHd1TDF2RldGdzJvSUVjTk9fcUNSMHd3MEozOUYyT1NlU1F0QzY4MVZtOWpxRk50clItMWVQZzhNUEpsbnlHR2NLSGRMQ1UwempSZEJR?oc=5",
-"source": "Shiksha.com",
-"exam": "cuet-ug",
-"kind": "cut-off",
 "date": "2026-12-07T08:00:00Z",
 "seen": "2026-12-22T14:45:12Z",
 "official": false,
@@ -11042,6 +11210,18 @@
 "kind": "notification",
 "date": "2026-12-05T11:15:47Z",
 "seen": "2026-12-22T14:45:12Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "8833073c9f04",
+"title": "Kerala PSC Admit Card 2026 Out - Download Junior Assistant, Cashier & Other Posts Hall Ticket",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGhUN0Fha0JfblctS3l6NXBNdTVjRmJxVEczdGRUbTFZRjNaUlpTRnJ2dDU1SWpoZUVlal8wdlBOMkVrcTFIWXlMWHphaXJyVnpxYm1tYVFkc0NKQUhNRGpGSnlhd0ZzVm9XbUhKRTdOWU1LSVBidTBCZVJtN2hpV2ZkQ183dGxTSGppbVFwMHltd0pYQUFBV1Y5UU9hdk1YQUxEdFpNTUtIY05UTGFKVnEwbW40SVE?oc=5",
+"source": "FreeJobAlert.Com",
+"exam": "kerala-psc",
+"kind": "admit-card",
+"date": "2026-12-05T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -11646,18 +11826,6 @@
 "unconfirmed": false
 },
 {
-"id": "44df205c2331",
-"title": "CUET Physics Syllabus 2027: Important Chapters, Questions & Books",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU3JJZzlTeEZBSHNzUTFMWXhUQXo2d3VSaU1NRWRDaHNLejZ2WHFWOHhxOUpJNHcyODh4TEN2RWM3WEpaMW1qcGhTY0MwVVM2cnB0VFRiT3NlRFdPbkxCNmJpYVgyNXpFZzNlR2pwRUY0WU1QdmVWQWZGVC1XVDgyLVNn?oc=5",
-"source": "Shiksha.com",
-"exam": "cuet-ug",
-"kind": "syllabus",
-"date": "2026-12-04T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
 "id": "05ae1ef2702d",
 "title": "CAT 2026 Answer Key (OUT) LIVE: Download response sheet at iimcat.ac.in; objection window, B-schools cut-offs",
 "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNazUwV1VTQXlmSFFQZHJoOENGNVB2d3BHckp1Z2hVSndOT1JwYi03T3FsUTlhTjhHWjRCNzNCR2R2ODQ1Q0JrVktSUTdaVXlUdTRlU2VkbzRLTnY3dC12blZ0M05RVzROQ3hsdUZBbkdyVVlpWlBpcm5NODlqb3d2ZnVRT1JQU1hPWHI3VUVCQ252MEY0Ujc0Mjk1U212UEw2RDU2bGR0N1Fkd0RnZ1JmdVFWbUNoRy10Wm9xU2FCeTUyY1QxT20zWTBMa01Jc0FGSlhMV2U2RDZxdUxOV3hTaUJ0Y2NKdWlmbXfSAe8BQVVfeXFMTTlEWmNCNTUwZm03VFNodktrQXlUWFFpc2hvcmo2YjlQUk16S05fXzFINTVVNzE4UlJlcnlHSXpXcjdGSnNhM2ZiYmZNTjZ0Z0RwRE5MekFzc29GclNEZ0s4SVo1ZExFT0xsaWpObGg2UUM1RWdyNmlFeVFKMnFUazBkYlh0eVVvSzZtZElXUkVQTGJtOGY2QndraE1TZk1xV3lSdEswWnJoRlZibjI0NDJ0bG9kNXAyQzhld1ZfVm83YzNGeTR0VzZybmpNWko2UFBHa3dYaWpJd0JMWDEtRjlNTWJ5bE9BUWswdVhqUWs?oc=5",
@@ -11838,38 +12006,50 @@
 "unconfirmed": false
 },
 {
-"id": "d7cec07f39aa",
-"title": "RPSC RAS Admit Card 2026 released today @rpsc.rajasthan.gov.in; Check the direct link here",
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOUdWRlViVWlvaWVZa2Njd1RFS1FvbC1mLXVaTl91NEtVU3d0Zi1jZjZ2LXVPTVk2aWRwZWdLSzJXWTVEN2xpa1VCRjl4cTg4X1BMczlvZ0R3cHowYTRTT3d2bURLRkxxTk5SUy1LVTVUOW5aMENNZmdiSGFyZTY1bXA5d0N1VjJ6V1V1d0lERWxDdEh4bDA0eHg4VW1Cb2ktdVpzbWg5bzlqMHpNVk9Oa3ZCWUlFekMxLWEta2Z3TDZhQmlMSUswaU0wNEZPMXBjbU5UV0hkNlZYcDNKUTNVaHdJc9IB6AFBVV95cUxPcHprUGRpSHlXRXN3QTYtQ3JfM1kxUUY2Sm5ZNDNEdHZqcXFoT1NkQlVqTmNzLUFMUlVDUll2d0hDOHRtbmxlc041bjZ2NTRsSVltVUlTemJia0RwUHJlOC1sb3p6WU9NQmFaWDNZRHFUTmU1T2VwMkRXME56ZDhOSDJJS0FMS2NXZmZGWURsNG5MOHBKUXk4YXBsTEVzazI0NWJyNTZFcEFiNkFiX2xnQjJSaW1KVWhKQ1Y0S2VDOTZqelp5dy1xWVdodEVVVmVvR3RMSmdPMEprM3ZLOXNjbW00Tm9XMUtE?oc=5",
-"source": "Moneycontrol.com",
-"exam": "rpsc-ras",
-"kind": "admit-card",
+"id": "ac6b07c6f869",
+"title": "IIM CAT 2026 answer key out at iimcat.ac.in; steps to check and raise objections by Dec 10",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ19BODdLSFUza1d1WnVXb1FRaE9VYmJLcF9uOXMyT3NQU05DdVNPUWJoSHdXbUthNEF6X1dXalFyZUxrU3AwbEFOUHJIbHlaWm9VV2lHcGJycDFMbERJYm5ZandlQnJmaWUtZTl0cE1kcDUteG05Rm1zeDBCdFA2MHRqNWtwUlVMV3pkRVByR2R0SXJBb3dUMkFUeVc4bHJPWGJ0ZGlqNW12TUoxelJmdXdRVmctR21xVnI4ZzE2enRmX0FidUNPOE9MSdIB0AFBVV95cUxPOVduU1owT1NCOGhqbU02XzM2U0Q4bGJxS1VNQlRGN3lUZTdWS1FmWERuRmY1WWFSZlhkTnkyLUszY0FsYXdsZGEwQkxEb0dGMzMxRTJBc2NDUldJZUlVOHJKb2pSdU9BWndLQUZsZ2JNR1JNYXFYN0JLdWlqMUhBamMyQWRsQ0FrSXpZZVN1clZtU3RkMEpUSzlNaHp5U1VLMVk2bm9mOWRnWllHOTVwblRpNmhaY09kOUVPWUNQZzIyamZyb0tPMnlfa25HN00z?oc=5",
+"source": "Careers360",
+"exam": "cat",
+"kind": "answer-key",
 "date": "2026-12-03T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
 {
-"id": "1a9c101e20c9",
-"title": "RPSC RAS Admit Card 2026 OUT at rpsc.rajasthan.gov.in: Direct Link to Download Hall Ticket Here",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRWVldHprc3lfMExtcC1pMkpfcmpyc1pKbFl2WGxmMXBLZzJac0QxWi0zRUdfNDBYOV9oMXo2bVFGMHNkOEhkdHFXTER3bjJIX3hvLTVvMnE1dWVZdUlGa0ZvR1g4XzhZd2ppYUVOa0IzRGtGRHpUX0JPRkhvTFNkNlFhdHI3NTUtN1VpMldta2VYREk1NHlYQjF1MElyeTZkSVJuWHJpNnhCdThiR05ncldmTHVtVVREVGNSeDRRWTVRUDE2emN0Rm5Rc2hlXzhldWZvdmZ3eUIxQdIB4AFBVV95cUxPYnEwdGgxMUJEUE9aU3MzMHRxd0hPaTFWLTlELUl5T2QwcWV5aU11NTNUTlg1SzVzRC00MkQ3U1Q5eGhacEFpejlBMjhiQU1Ncm5wMmpCeUgxVzF6MWs3bC04MzlnQW05NkRVUnF1bXZ5TTcwQ3hKUjJFYVhDeG85d1haOWhNX3pyTVAza0wzTWdPQ0Z0U3RjSFlZM0FwWG1LN0JTSjRYNHI0R1BkRFZFNmw4eHF6Vi1VNDlfZjVSX2NCdzBWbVpGX0pxdVBTZWtoekNXMG50RTloSDBhMzg3QQ?oc=5",
-"source": "Jagran Josh",
-"exam": "rpsc-ras",
-"kind": "admit-card",
+"id": "0bf3e6195ef7",
+"title": "CAT 2026 Score Calculator via Response Sheet & Marks",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUEtRlByc3dzVVJULWQ4UmxYSlpxQmtuU1RCc09uM2JCM0dsdFNMSW5mR0t6bkc5UWo1WnotVGNtMk94YmpLMkFzNHZFa05qV3JtZ3h6SDhnNkJfM3dmaDFLRkVzY3BxQ2I3VGsyZEd6RXlzdjR5N1NGVUNLZGRzSkw1SjBWdk9zaDA2c3RGNExBa1RvRmtYLVBnMjhYQQ?oc=5",
+"source": "Shiksha.com",
+"exam": "cat",
+"kind": "answer-key",
 "date": "2026-12-03T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
 {
-"id": "fe5b151eb9fe",
-"title": "RPSC issues RAS Prelims 2026 admit card; see Dec 6 exam rules, download guide",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnNudmcxVDJSZmwwOHNRQmNpYmdMbmkxeFhRY2hTclllZjFtU3NSMFE3TFZSUzdBM0pONjF1UkJPb3BMaW1IOW92d0NqWFNYN0p1UXBIU3ZKYlRjREdIQVlEZG43ZjV4Zmw3N3NzeDllS1E1bUJrZ0RhSy1xMjFDUXpzSU1nLVlXeW0zeUVQOHItWHNlUlYwcFVKM1lkWUpZdDZXbg?oc=5",
-"source": "FlipItMoney",
+"id": "be70d84c4a58",
+"title": "RPSC RAS admit card 2026 released: Check download steps, exam date and details",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGU2MHRfNWo4S3dJQ1RuT1dvR1FyNGV5UThkWmlNZ2tqZTc3MmVtNWtSVXVFa0JDMlBZc3JoZTFhUS1hTzJqR3RoUmk5WEZoTEVLRkt3UFUwTXUyUXZjd2FPeng5YjdNZDBxQXRHSTUyOWxHZmVTVmZKZHFBZG02bHdWUDZqQUVCNWx4LUEzdTN0ZmR2WVFpWXlTZjlNSHZVdUNkYkFJNUFQWXFrc3pkcFpmZnVZTWJSV2JudV9DWWtRemx4OEpaRw?oc=5",
+"source": "India Today",
 "exam": "rpsc-ras",
 "kind": "admit-card",
 "date": "2026-12-03T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "a32cb463434e",
+"title": "TGPSC Various Post Exam Dates 2026 Out – Check December Schedule at tgpsc.gov.in",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1lpOWdpSzQ0cmprN3huQTd5TTc4NTZMTms4YW1WM1BaVHpmMDBmOERKcS05enRta0Rsbk5iWmtDQ3dGeVNWYjB4ck9BZmQ5RzVfUmplLXRvblkyYXlQY0ZiNThBU0RZUWlnemowYThhcGtDTGpvc2xKT0sxTG8tU3ZPMXV0OUU?oc=5",
+"source": "FreeJobAlert.Com",
+"exam": "tgpsc-group-1",
+"kind": "exam-date",
+"date": "2026-12-03T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -12330,42 +12510,6 @@
 "unconfirmed": true
 },
 {
-"id": "987a3d5b5b51",
-"title": "CAT 2026 Answer Key Objection Dates Out; IIM Indore to Open Objection Management Window on Dec 8",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3l3LTBuZUphSDR3WFdHU05YMXk2RF9tTTBkUi1GWFNkTU82WUpLMmNNZDVjRi00Tk9RUDlDLWJ5U2NjYnJHSW5iWm9obG9fZkF5QWlUcjJMMjZkQXJYbEdjNVpXcUlic2k3dG9qZ0l6YXg1RHIyZ1ZUM0V0T3VQRUxCaFZnc3JTUWttRXRlTkNoTXE2dF9aTTZnaTVaSGh1cE5JZF9iYVVTUzJKZHFtVHVyV1R3cVdLaXlnNllmbUZ4YnNVV0N3M1lLc3BQNzFYVUJNSXU2VlEzdw?oc=5",
-"source": "Shiksha.com",
-"exam": "cat",
-"kind": "answer-key",
-"date": "2026-12-03T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "50aa1c8a79f2",
-"title": "IIM CAT 2026 Response Sheet Released; Direct Link, Steps to Download PDF",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR3NRS2xPX01iR1VNVDVFVFZIejhBSXdKLXJOOVZyeHRTQ1V2cHJHRV9HTWg0Wm9FUkM2bEZXQ2tIT1hoeDBjVlRJb25lSnBVRE95OE1uOVR3cHFTaElabzZHYXZZR3hJR3luRDYzNG1fdC1IeWwwc2lWU3FzdjZ6ZVdBUzVUZ3EwOWpFMVM3OGZvTEViV0ZCRkZXMjJwNkxtX1oxdHhnUjVMWW1xN3ZUTXBCTWR6ajZj?oc=5",
-"source": "Shiksha.com",
-"exam": "cat",
-"kind": "answer-key",
-"date": "2026-12-03T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "dd73365177f4",
-"title": "CAT 2026 Provisional Answer Key Released: IIM CAT Login Link to Download PDF; Objection starts from Dec 8",
-"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM3hkY2dCSWQ5R2t6V3JRTnZPSzA0QzlEN2tDR3c4eEF4Nk9xN1Z2MHV4LXFHdnpFcXNwUVFpV25XMUtHMFc1aWxFbmpYdjFGVkpmbkdPTW5Hc1d2QlMtNEhQUC1TSVdxNGIzQU9mMHJIVWFuQmdWQVBOZmtsbi14YXhyRU8zRzM2ZUxnNXp0U0VkdEVkd05BS0MxbjJWUXhLRkFhVFd2elBLbndMU1hUd3IyZ3luUUxYNXFTY3dJNFEycW1LcUxXVjJZMFlWZTNhMWd5YVZkbFFsbU10cUFiYzFwaHk?oc=5",
-"source": "Shiksha.com",
-"exam": "cat",
-"kind": "answer-key",
-"date": "2026-12-03T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
 "id": "b053eb38f1f9",
 "title": "UPPSC PCS Pre 2026 Postponed? Official Updates and Last-Minute Strategy Blogs Home",
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfcjBHbmJaM2t0WmNuZGtOUW9WQWFmS2FGbUUyYmRoeWQzSXlYZkRRMlZHZUh2Mkg0VFVEcjJ2VmtfWURwUjlXQlNMNjZSeGQ3M21XNXhOYmFmLUVUamFlWUplSkl1djJEUXFJSHZkM3NVYjBzS0s4ckZQa25fS3c?oc=5",
@@ -12578,6 +12722,30 @@
 "kind": "notification",
 "date": "2026-12-03T03:27:00Z",
 "seen": "2026-12-22T14:45:12Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "27aa5d9bbb9f",
+"title": "IBPS PO Interview Preparation Tips for Final Selection",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yNm40WGVCM25yVjhub3ZmamoyM0d3QjJzYm0zeTJod0hrMlowazRDVE91al8zNDlwaXZZRXY1YXBxeXh0SWpPUDJVRzZyZHNIQnBWZTR5YjVoNVRkTkxNMWxJa3dkb2VuYjhrbVQ3QzU?oc=5",
+"source": "Bankersadda",
+"exam": "ibps-po",
+"kind": "exam-date",
+"date": "2026-12-02T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "cd75df9dce54",
+"title": "UKPSC PCS Answer Key 2026 Out at psc.uk.gov.in, Download Official Prelims Paper 1 & 2 Key PDF",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwRHhNVmtjcHUxcUZsVXBiRE5kcnBQTWpnUmEwcWU3VUdoZ3ZSM3g3MWJfMlJMSk02VmVjY0I4T1l5Y25fSElfR3lNQW9YellEWFJDckRVQVJ4eWxWRGVpZ2V6d29vZGdLWkpnYjZJUnlyN2sxX1FB?oc=5",
+"source": "Adda247",
+"exam": "ukpsc-pcs",
+"kind": "answer-key",
+"date": "2026-12-02T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -13206,38 +13374,50 @@
 "unconfirmed": false
 },
 {
-"id": "0f5b7d0aa57f",
-"title": "Joint CSIR-UGC NET December 2026: Scribe Registration Begins For PwD, PwBD Candidates, Apply Here",
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaDNxMzIteHZtUzlFUVUzcTM0MDN2ZXN2TWNqT0ozSUpjMEtINFI2TVlqblBmR2JpTlJZVmNGTkl1SUFPSTZ6ZUptUllQY3JyR0VIZFVVamwyaE04eHFkLTlubEdaOWFVRXZ2cjRqM3VZYTJTS3hfZDF3MERvRmI0bFNJajVvU3RJZFdnMUdYQUhWZWN5aG9XQ1FfbjRpbldtNVliMFhPZkV0N0p5eFNHR1hYeVg1RDRxaFZ5eERnOHNlcnQzQ25LcFdaMXR5d9IB1AFBVV95cUxOb29UVmlLZGFDUjRJYmlVTEZhQkVCY0FFNWtQeVRRY3U0WS1kc0x3MEpocG5GcnlsS0Zyd18yNE4xODByQnUxb0tYUzE2TEpuay1HMWZ3dWhyUm00OV9odVlEWE43dE50S1NIeGV5Y0JlVWd1UGJaaW43elNPRVJfREtfNW5IWXpLVFVQM0hxYnVkRDB6UmdkWHRvdms2bjdBYXNPaEE5RjR5YU5yT2lEODFnYzhZYjE5LTVSbTF1Nkp2QjRULWFzT2RtemJtNGhIWXZmaw?oc=5",
-"source": "Jagran Josh",
-"exam": "csir-net",
-"kind": "notification",
+"id": "82c2276af5cf",
+"title": "APSC Junior Engineer Result 2026 Out - Download Soil Conservation Screening Test DV Shortlist PDF",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODNQLUVrMHVEeGU0MVJuenBPV0w4a2xkV1NqaUVYV1ZILWZzYVJqMy1SRVN1cFVtUHJfQXpKVS1iOGhqRGl4aFVJb1YzX25GRUFJNFJuMFJUTzZTTFhpOXVFcmdyWWk1RkFXT09rUEFIU1N4MXZEYjJGdGNqRFk0SlFaYzQ?oc=5",
+"source": "FreeJobAlert.Com",
+"exam": "apsc-cce",
+"kind": "result",
 "date": "2026-12-01T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
 {
-"id": "27c97bebfde5",
-"title": "Joint CSIR UGC NET 2026: NTA opens scribe registration for PwD, PwBD candidates; deadline December 3",
-"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMnY2Zmd1ejFKcGFZdUQzTjdoUjdhQzAtNXliRVV3VDZlRDh6SUttQWIyaW9Gbk1hRnZfWExlUFFIUTFIR2pUWG43eWVqYUlBcFUtODZhVXZPN2JBQzYwZHBUcmFsWnhpUFZpMEhja3JzbjgzLVpfWEpCU3NlUkMtdmVHWGZJTVZ6b2k3V0doY1JqVHhYejE0TERaa2RVN2E0aG1LTnN6eGpKM2QzV2NmRlhucjU4TzVycjJRX3BHcmhNMDI1b1kyc1hLU0dHU1Nwb3lLNVRKUVpqQUVGWXo4aHc4bFBKQ0ts0gHuAUFVX3lxTFBuQnc0eXZhQkVOTVpaZGpJRk94OTlPcklsMlpwRnhscWEwQlFkcUdLeTBWY2dPUnVzN3AxRHBRbGhlOGFnMnBBMmlqNHpJR1RqOGUxbmZPRXh1emV2WElUSVFwVFUyY0hqRzlrWnFWcTFhZ1IzWlM2ZmxNZ3dNQ0dUbzlDa3dBT3lmUW5TSUUxRExjYnM2RXlYczlFeGRwN0lneHR6RGU1b2dwbi1QemdPazZhNVNvN05wUWdLTThFU1d5bVJxTzREYVU5Z3g3N0NuMEhZQ2RKTUNtMWRHQTlaem11MTdzRVZhbWVkTUE?oc=5",
-"source": "Careers360",
+"id": "be90c1933b27",
+"title": "Joint CSIR-UGC NET December 2026: NTA opens scribe application window for PwD, PwBD candidates, check details here",
+"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNODVzWXExMXBwa25VaHlMazhEU2RnMEFZUXdLc2djTnFRTVFXQmxsdFJnQ0pJWEN6Ujkya2xWcjREa3pZa1FPeGtjR25fZTBCN1VqdVFIZ2ZSNHdXM2pLQUd4RllFWXlQdHpia1NNY0tFOE9ZV3lUSl9Ycm9PUWRXQWxSTm1EaFhxN19ubFhJQVFGbk5CQkNueTlPOVEzcFIwY1FWdV9pSnEtcTEzQTZmU1NBd0c1eW1QQVQyRTI5cXJOcXBENF9nc0JiWU5xdkVKR2E4QTdVSXJoQzU1clNUTnYwVGlhVTZveWVLcUFhYzRLMXRGT01z?oc=5",
+"source": "India Today",
 "exam": "csir-net",
 "kind": "notification",
 "date": "2026-12-01T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
 {
-"id": "a6579339badd",
-"title": "Joint CSIR-UGC NET December 2026: NTA opens scribe registration window for PwD, PwBD candidates; check de",
-"url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNT3ZjZEtwMjI2VkxNelJ3SkVkOUczUTk2ZXdhMHU0STlZMnRfSTdlLU5sWm4xRE0wZFJXOHk1eFBDM0JhLWx0Qy00RWxUMWZ5bjl0MXpqWTh5aklfQV83S1ZyNVJzZTZraFpRWlFZc2lXVDZvODY0UjJKRV9WZ3QzUEp5WW5HclJEOUxzcDMxcVozQ0ZPUDBHQ1lkX29LeHJwamdnUlYxQ0ZBZjhqY213ZndWZzRacDlxajBxWVhZQ013MFdWbWFBaEVrWFVYQ2FfZDdCWkNlTzVCeHh1Z2l5SVFydGJYUFlLVVNHemxoM1A1OHNYcnRzQ0JrRFAyWFdmRFl6Sk1TZUhSdXY4dHhBaG530gGXAkFVX3lxTE85VmRNOXVIYVdoTnpTbm85X1dDYm1NUWdRZnFxejFVMHk5ZVVmS3FETXhzNk5QbGFsdDBxTC1tQ200TElkMkpfV1hCaVZJdFJuNS1aY0RRb3JNdDJrMnVHMllZaDRSdU1MTkJhZEVOVjVkRm9ZODdlSkd0bWxfZ2J5TTZyVUUyVElHMGNGQWo1Y0tRLUlwUzlMLXhwQ2JVUkJiUFZTTTk5OC1wSkZXMHgxUmdKWkFpenBuaFp0MTlSR0g4X1FudWIyREMxNmNnenVpQ3BLNW1CUzlrOUs4V1ZoaDhQUUFES3VSdUFMMWo0eUpqbkY4RFFUbF9Na09ZdjA3WFNpWC1sLU5ULUJxYVRiOUlDNGVkZw?oc=5",
-"source": "The Times of India",
+"id": "c3506c6f898a",
+"title": "CSIR NET December 2026: PwD/PwBD Scribe Registration Begins; Submit Details by Dec 3",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV0t6dThoTkVmVTNMN2s4N0RNbk1VeWxaaVpETEV4RFU4eUlsM25IQkdfeTluSHJETUdZdW9VNmx5UkRBX2RucDJpWklUaVJHTW1LdF9oQWdJY0FFbEljSWJkQjRzM21sd2dUMTRsT3g5SjVrdTQ2ZWpPS2V4N2diY2NmNlQtclNXZFo5WGZ2Ynlicnpaem9vOXFRU1ZPdVRfaWVGdW41cHVfZWZvZVEzR0tKWGdEeGtrTFgza1dJdTcyZXA1SjVLOFVqZkJtQTZ0WGpQMFRB?oc=5",
+"source": "Shiksha.com",
 "exam": "csir-net",
 "kind": "notification",
 "date": "2026-12-01T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "7a1565bf7b6e",
+"title": "CSIR NET City Intimation Slip 2026 Out, Check Your Exam City and Location",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1BhaFVVNHZKYXNDQnNvYnp1R2lpeE9BekF4VzlSQlZ2QkpZQnRxbVBvUm9nSm9pa3pPYmhoV2tqV3h2NHdWTlktQktwYk5Zd0RzS3Q3aGJjTzhRR2FuZDdYVFJRNFhRZEVjeTNzQ0pIWUpoc3BUNG8tOTcwVVJSSlhHYmVpeF9odDR2MGRyUQ?oc=5",
+"source": "Adda247",
+"exam": "csir-net",
+"kind": "admit-card",
+"date": "2026-12-01T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -14526,6 +14706,18 @@
 "unconfirmed": false
 },
 {
+"id": "88b14aabf1c9",
+"title": "JEE Main 2027 Form Fill Up Date (Out) - Apply Link and NTA Updates",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTnB0N1FGMlE5SFI4eG9xWVkzU0RUZkxYQmY1YzRackxDTnl0MF9NTE9uc0pZM2ZWdnFtVXZ2X1J0WEV6a0RhSVdtWTIxWXRrQnk3amVWVWpwRHZQUjhqbk5wbTUwWlhoYVh0dF9wTjlVNXd6Uk5TYkIwdld2MWFYZg?oc=5",
+"source": "Careers360",
+"exam": "jee-main",
+"kind": "notification",
+"date": "2026-11-27T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "cf1e6fa87b39",
 "title": "SSC CHSL Admit Card 2026: एसएससी सीएचएसएल टियर 1 एडमिट कार्ड कब आएगा? जानें लेटेस्ट अपडेट",
 "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWGpPMFpwdDhCSmlqd3JwMTBaRXhtRVlxeFBIM1gtX04tQVd4WUFsSk44S3djZ1pmbGNiNmdNQlJ4MFRxMS1lR2ZSbTRLdmNZUjVobVktSTA2UHc2R2NsR2ctR1ZGR0dXNm95WVBDT2RuM012cUtCRjJMTzhTX1BKWEVDQ0ZkUmFDNi10YlprTDBOX05tUnE3aWFLalpDLVdUMXVkd3V0QUZneU14OUVvVzFpNWVuT1NDZURYUXV6RW4zOHIyTndzWmV6ZTg4azJBRktjMUgwYnZrUdIB4AFBVV95cUxOWG8wSTNsdEVGWFQ3SUY3N2VINWVRMWlaTFV4Nmt6M0ZlZ1Fld0pEZDJLQXVBR3RNb3gxQUhaWVhBdUhkNnlkd0Z4NVJNNmdOSC1EVWo3X3BMMmJ4SGZ3NFZUa1FxRExXV1MxeXhualphdXpRMHMyYndhak1ZOHNGWXktOWstbXhoRWdCUWhmYVNSb04yXzE4N3VHamVnWW9sbTMwRjRfRTQtRTZ2N2dWLXc4LUpOT1Fzd2h1cmdrUU1kUHIwZVVxVzVpbmIyZTVBX3R3VFE0Wmd4U3ZiVnI4bA?oc=5",
@@ -14826,6 +15018,30 @@
 "unconfirmed": false
 },
 {
+"id": "ab5a9581cc85",
+"title": "SBI Clerk Mains Exam Date 2026 Out, Check Complete Schedule",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MOTdUUXk5OWdvekZyM0FHNEtxMzVQTW4zblpqVUFlX2pHdVpEeDdrVzZqck00WXF3cXZ0bFdjTEN6WE92YmVJSWpwREFma3RUbmtDbWhtOUFmbUxtUjFKXzZ2MmgxcDZZZThJ?oc=5",
+"source": "Bankersadda",
+"exam": "sbi-clerk",
+"kind": "exam-date",
+"date": "2026-11-26T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "52fb1d667c1f",
+"title": "Karnataka NEET PG Counselling 2026: Round 2 final seat allotment result out; 3,355 seats allotted",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNU0wUkpWMUp3WV96akd2UUI0RUdOWFVMVjJHOXd5TkwxMDBnQ3hlUGd3UjdxQ19VUXc1d2ZTbnFOV3pJQkFyNzc5dFZqTG0taGc3RjNaYXVBZTZMalozeDU2d2hVcGFWcXZXNHJPTW8taGFwREJNaTJCUDF3LXAwSUprMERUWVZGTGtHb0MwNWY3WDhzY3BfYTlGYk5RajdPdDFZVGk4MTR3RHo1REJrbGltYWhSWUt1bzJqanlNTU04c1VHM2ZKZDVyLW5hNk93bTFLNWZmR3VEVWc0ZFdBN2RWVTRSOFJrb0HSAe8BQVVfeXFMUGloTnl5WW00ZFFUdkthNXdZX0VpXzQ3N2g1VmhiRFRsdmhuS296LVFCU3pBT2wzVVp0U0ZNMGY0bnQ1c3JmbF9haFVCelVFU3lkOWlXZW5RTGEzNVhqLWhPS0kzOUVpTXB5cHY5RDhtMk85ZlNMcjVBdGl2Mkh5UjZDb0RjbFpxZU1GamJUV21STUxOV0U4ODRreFV4SFBLOFJvQU5sN3pIZnBxY2hUdjItWEsyOHBFZnQzUzFBSmR2QlFCeGpidmRPVExwS2diQTRWRXdfYjlSTWdvNFdOUG50eElwdEh5QkRSc1AyY1k?oc=5",
+"source": "Careers360",
+"exam": "neet-pg",
+"kind": "result",
+"date": "2026-11-26T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
 "id": "8a64271e1253",
 "title": "Karnataka NEET PG counselling 2026 Final Seat Allotment Round 2 Result Today",
 "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZklnd1Y0YlRtdnZCaHVPbElCWGtTNllnMWNucnM3ekYwREozYlEtUDhZTmppVEQ1Nm1Ld3U5aTJrRDdQcmtpWWMwbFhKQzFZa3BSY3lFeUxSZnJhZDhtb2lId01fVkY3Zm1kdHlMNTdGNmdXQlFhT0Y4ZUs0VjJITnY5M3JfTGZrS1FINlEzX3hyaHlaU293Zm5aUi1zVGswZEFyZUh5Y2ltN1hDbUdxNk1HbWxCc2NoZTZyN0JJd2RyTXJqeldkV3JRWkJlNy1CTkhHSHRoSXhXTXp0cnpaakM4RVdueHp2dW9PVFMxbHdYaDZHRU53M0pXUm56RHZMbWlzVEdkbWFud0I2cndwNg?oc=5",
@@ -15114,18 +15330,6 @@
 "unconfirmed": false
 },
 {
-"id": "59b28ff6bf45",
-"title": "Karnataka NEET PG 2026 Round 2 Provisional Allotment result released, final seat allotment today; check...",
-"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNX1NLYWlyYm5uVjFuN2I2dDU3eHQ1WXQyM0FRWHE3N3oxSmthR3dXZ1N2YWlnSjVFS0Y5bGNMVjl2bXRwMXlBMUN1YXBHNkFBWTVhaXJOZE5kcGNUdU9uc3VtSDJLTnEtM05UV2JZUk8wVV9FN0V6S0ZzQ0FwR2ItUzRiTjJvX1hYUWNSRG85MHhKX1RBUzdmV0VSS08wUzAtVkNvekVqVG82UENEWE5KMkNEU0I4NnFOV0tUTlJ1Z21INng0bExiTkVfbS02MDM4c1VSVkJGbkJqQmNNOUkyZ212R0hqLU5OSWhKNS1DRVYzOUhzbE1nWDhyRmVNNE5YbC1wRktsVDFva0k1SmfSAZMCQVVfeXFMUHFQcjJ6a19JX0I4TmFHOHZwdE5ZOHdiZ0Y1RGxYZThlalNaTWhQUlZHc2xKMVlBWjdnOVhUcXlIS1hUSVpMdWgyVFphVlNZRWFobDd3OFRNdl9XT3hZTHpleTNmVUxkZElqZ3FJWEh5NlZzT0pnd0NndWtuOUw1RVREWFBpMVIyMExQOUt5VktmM1B4NzBBSHZPMzFvTUh3WDMxU2xZRkJEY3VfaEhxSy1sengyS3htR3V1VVEtZWJqbVoxMlkxUlhtMHE4VW9NYUNEUG1vYm1GaDBjM2t5d18welhkTW1ZUnRDMTRwVGZMTzdaYkRMeXhiall3dzlneXM2aFY1X3g5bWRxQVFsRU9qMk0?oc=5",
-"source": "Moneycontrol.com",
-"exam": "neet-pg",
-"kind": "result",
-"date": "2026-11-26T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
 "id": "174a01885398",
 "title": "Kerala PSC Recruitment 2026 - Apply Online for 39 Field Supervisor, LD Clerk and More Posts",
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUTgtU0NfZm1uNkFhb3ljSS1mZENDOFBmZmxzaW1SZXY0TFZLUnFaYjFDZ2xIY2JNQ0JyLTd4YUNhd3dOcXZ2dURoOTQxcnAtVjhyV3F2WkQ2ejNwRzgwWmQ1TnFnel9RbzNJbDZTWW12WGoycFJUSkFvLW0tRFFrb1o4SHphLW1Ca3ZoazdjcGt5bHdJdk5vLUMxZGhTdlVnMThzQVdSUlBOakRnUXEwSzNOU2VCWFlRZTR1WlRwUWp1dDFiQ2RuQnBIZ3ZmUHM?oc=5",
@@ -15170,30 +15374,6 @@
 "kind": "result",
 "date": "2026-11-26T02:42:17Z",
 "seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "4ab613b4d423",
-"title": "JEE Main 2027: Over 15.6 lakh registration forms received; late-fee window closes November 26",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX1FPdGY0dndFdG5DTUdmOFpXX0ltVDR1UGxfUUlpOE5nb2F1WW1abjBZaEFtbjhQM0VGRXYxYnQ2Zk8xbGJqemR3LXZySU1IeWc3RHNuVXJINmhkZ2ZxbEVmVkdyMGZTdjBqUmc1cEtsX2lDenBXb2IxcmxEbWJyTVJDeU5uUUR4MGF0MDdVbVROc0g4bWZBRi1EZnFnMk4tclYtU2ctYjFPZExYdEtuU0w0aGQ5WXE3MXo5dTNvbWFxZXhMajExcGkxTG5vclc4ZWJF?oc=5",
-"source": "Deccan Herald",
-"exam": "jee-main",
-"kind": "notification",
-"date": "2026-11-25T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "f6db8e87efce",
-"title": "JEE Main 2027 Registration With Late Fee Closes November 26; NTA Receives 15.73 Lakh Applications",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDN3aXNGaUl0YXVud2tNV2tJY1ltUVVkd3RzUFQwQTdSUkdlQUVPT1ZENjMzTml1SnZDSTRSQThYMko4VVRhRUhRS09XaTljY085VEFsTDZZeDRHN2dTVERiSkN6LURsZ0Y4ZDBheTZUQkhhM1lzNEw0cUM0SS1uWElWQkxOT1NuZm83R1VheThFWnJ5Q1dfMG5ubTNvNzhDelo4RFh6bzk5Y09hTkNqOGdFQXpXbUhqYVRhUHpRU0JqSE83NXVOVkg0MW9jYU3SAdYBQVVfeXFMTXh1eGxZTW14ZzdjaURFQjlkVk4zTWJvcVEtZ0h5Zl9aZXlqNVU1RUFnRlg3NkNEbFo5MHRPZ0lPQmdWMDhaYWdoWXZXdXFzV0xRT19XVUZlTlZ2Ykd3OHBPdkEwZ2llMzdyVlIwUzVXcE5wM0RwZVRldk55QlNHSEtXX3FrV1RPd0puSTZXV016QjAyYXQ1MzIzcTlnSVRwejRjWUxwVk41RG4zVU84bmpCdjcxVlhlODBKQm1nQkR4T0VFMm95dHctZVZTYXhHVjJhbTZQQQ?oc=5",
-"source": "Jagran Josh",
-"exam": "jee-main",
-"kind": "notification",
-"date": "2026-11-25T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
 "official": false,
 "unconfirmed": false
 },
@@ -15374,6 +15554,42 @@
 "kind": "admit-card",
 "date": "2026-11-25T08:00:00Z",
 "seen": "2026-12-22T14:45:12Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "b58aae422d17",
+"title": "SSC CHSL tier 1 city slip 2026 out; CBT from December 3",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkV4MXhFcW95cFZ6OGRCdFc2WWtWNWFMNlE1UGV5VVV5MnVTcHM5eGdDVDFha2l4eWlNdzVHLUlXcGloSWxoNm1WV1lONGNvTXJacGEwUUNaQS01MTJONzlJUmlyeGFOVzg0NjBUNU82bXM5S19HUEtqTDE1RVFrQ0F5aUwwQ3VVVVJtdks2RGY4Z3J4aWtJbExJWTctZllrcmVBaDBxbENCNEUtamFMQU5jd01Kb0xMR2tXM2NZeU9KeEhtNjlfd3hnRmXSAdIBQVVfeXFMTThwc2E5WlBWN3AxV0c1X2F1QmVxa01qdnptOTV1NHJrU2hsZnV4QWhTc2hVM05FRDNKekVnUjJJbHhiSGoyb0hUUmlqR3hRN01TS0Y5QzNNUG83Q1hCRkJMYUhvWFZmaEdSOGZacUM0TU5yOXN5TmRmUE1Vc3JyMXpwLUlWNEhjclF6VVRWUFc0Q0NlTTl3OFpEa1B5OUUyVTZzejIzRHFDVThBMHA5UWw3aTNjdDdxRjUyRVVZRF93SnEycnllTjI1QUZKb3d3bXpB?oc=5",
+"source": "Careers360",
+"exam": "ssc-chsl",
+"kind": "admit-card",
+"date": "2026-11-24T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "e3564857fc8f",
+"title": "SSC CHSL Tier 1 City Intimation Slip 2026 Released; Check Exam City, Admit Card Date Here",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdzhiWjZIZHlSY2JaVGFzd3c2Mk9PcVNGemxJOXZQRmtoRExLYmhhN0l3VXB1UWtwUTJFT3l6Snp2ZUhjdXBHNWpuOFRURDdCVWw4elZjZ2gwM1hPbi14VjdGNmdxT19EYVFKeGlnVmVXOGRlcFBzWThfTnVsN24tS1BkZFlidHZWTHpzeGdQWnhCT3lvbDhUTEZGQ1pEOXo0LWpWaDhQdWNZb0hDUWNKMVJic1VqV3RuUHJ3cjR6aWlVeWYyUzZxcFBLekdQVWYwWVQ2TEdzWllXMXBf0gHiAUFVX3lxTFBYSjVjZlNYMVh3YzdLV2xlQlYtdTI3R1l1Y1p4OWdQd3hraEdMelNYcEM5aEFKeWEtX2VHcEM4UnQ4N1JWVENwYmdjYnM1N25pa2JfVUdVc0xnSFMydlFDQ1V4RTlXWm9jNHdfcXZWbE5FOGcyWURwaWQ0X3BsRk9TRTBPZjd5cE1YRUlJUlJMcTlRYTRadnVkbmNEbzlBWVhteWlCNjJnMVY1Ql8xbHhnVWJlWEh5QThwTUZEdHR4STJpZ2VMZWZSc2RLbXJkSjlhUUpycllDWFI3U01zemFDelE?oc=5",
+"source": "Telegraph India",
+"exam": "ssc-chsl",
+"kind": "admit-card",
+"date": "2026-11-24T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "361d1b49ca5f",
+"title": "SSC CHSL City Intimation Slip 2026 out: Here's how to download",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0Z6M2pjU3hxOXhzY0V3SWwzNllORXpKRHd4U1M0SHB4RndVYnFGWTZkTUx3YmNxczhwdEdVci1nZ2RwbXhOZXBOY182ZkxvQWhqSWQ2dFpyeDhlZ1prQzV5T3pENUZaSDMtQUlvYmsyckU5UXM0YUhXRFJkQ2ZmOWtKWml4YWJsSUVSSjhheEgzbkxPQ05mdnJyWWVudUs4YWpsNXc2YzRfX3pwbDFHWFhlSQ?oc=5",
+"source": "India Today",
+"exam": "ssc-chsl",
+"kind": "admit-card",
+"date": "2026-11-24T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
@@ -15630,42 +15846,6 @@
 "unconfirmed": false
 },
 {
-"id": "22b99e4ba7a1",
-"title": "SSC CHSL 2026: City intimation notification released for Tier 1 exam",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdU9WNFFKNGNsVHU5LW1ZZE1PSkZ1T1FQcjEyYzdwRVl2cHlnUkpvbG1tdGFDaE1UbEFDNHVjY21fSzYtNl8yYkk4S1k2MGVoWDQ1cU90dkxybm9jSDhSZVc2cmF5TjkzMmpmOTVxRFE5WE85NlloZzkzZG80SHRCWVE4WnhNdFlSOUZxRWNhX0NIN2VTMkQ0ZDJQREY5c2J5TXpSMjJaY3VxbnEwajFvRXgxWjB6cy1OUmtULV9jdEhhajVxanl4atIBzgFBVV95cUxNakxEdTdtMFZ4eHB0WDNGMVVzVFJBTjFtbXVHOHJHaUFvcHpPblN6QXJwT3hKbnMzSktmaENlbnYzQmhuRXFzWlVJejJKakUyLWJGMGlTaFJlU01PaE9Gb3FHV2xFWmlWdmdLZG5pd2xzNHltd3huWDN6TGU2YjBYSk9WME5ZZHp3UTB1aXZkc3hEZ1dTbHgwNHRadk9TaHNoNGthM2d5akM1Y0lsQUtXeXR3VkpDcV9Ob0Q3R2pxR2JlWmdDbUlIMnM3eC12dw?oc=5",
-"source": "Education Times",
-"exam": "ssc-chsl",
-"kind": "notification",
-"date": "2026-11-24T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": false
-},
-{
-"id": "566f837fd0a5",
-"title": "SSC CHSL 2026 exam city slip: City intimation expected at ssc.gov.in, how to download",
-"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTnZPRDVJY3lOTk54RkstcGp4X0hlMVFPRHNraGpLYTBKcDNORWV2QVEzdHdsUmtHd2JqdjdwaVJhdlBSbWg0ZzdXZ0RiZDJ2a3I0OVc3LU9Kb3Q0eXB6cDU5ZmFlSFEtWFJTa0JaMWVHQ3BWV2hYNjVubHl2NWZ1VFNlTkxGLWVCdm5pRThSTGU0WkwtYlpJUUVoMnBtQ0J2ZjhCWDJnQS1WY0tzYXctdUJEMkJ2c21GS3IweHVWMC1jM2dDVHJLOU5jZXZoS3VvNl8tRXB5N25LQnV6RUR5Q2JRN2tCcGhIc1BsZzlFV3RYRW_SAfoBQVVfeXFMT05QYzlLM1VKbHFNQTJTbzFVUk9peVJEc0t0RW9aRm1oUlRBdVloM19UeWpmNGdWRUZuWmwyenowYVRRdWt1V0xNRGRhR2VIN2dBMDdOUVpMa2ZXajZkcHNpZVc4UmxNVDVtY1huZ1pCazFHdmlNN3NKcmpZQTdfbU5SZEVwRzVKUHRmaEJTSnQzeVpTWWdUbS1pb2tFRXlHZjgyckJHWkZrWEFlWjAwbjFFSXJMdHVuM1pwV25jWktyRzFGOEwtX1QxVXRUUGdoRm82OUZHRFF6Ni1fbGlpaGZ5OUZpcXRyUHlBdTlvSjM5V3RJV1FVeUkwUQ?oc=5",
-"source": "The Indian Express",
-"exam": "ssc-chsl",
-"kind": "admit-card",
-"date": "2026-11-24T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": true
-},
-{
-"id": "34decc71cc9a",
-"title": "SSC CHSL 2026 Tier 1 city intimation slip to be out soon at ssc.gov.in: Direct link and steps to download here",
-"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNei1Pdzc1aDc1clNxWnluRWZFYnhfNTZiSV9mSFNnZmVES3h4RUFIdFZiQ3FGeEF3NUNWMG0tQXQtdlBKMko0NHcyZzVIVEp3VEwyU1p0d29NSFh3M2ZEalFqcTUyeWlKM1dnTmJTY1Y1QkdMbTFQS2J6c1dCZWxzTGpXeU8xcE9hRXhRNThEd3dMTENwYnc4YjV5c1EyYjdrVllzekNxYk9McDJfN256ejlxQWlHM2hzRjhjRFg2ZzYxVW9KdzVFVjlPUzNldVpHMlRvRC0wekVzRm5zYUJIRFBQMGJmSHFQU1RDQlFwdXJDQQ?oc=5",
-"source": "India Today",
-"exam": "ssc-chsl",
-"kind": "admit-card",
-"date": "2026-11-24T08:00:00Z",
-"seen": "2026-12-22T14:45:12Z",
-"official": false,
-"unconfirmed": true
-},
-{
 "id": "5249f9faf31e",
 "title": "TNEB Field Assistant Recruitment 2026, Notification for 8000 Vacancies Soon @tnpsc.gov.in",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pZDNFVVd6Y29XQVluRTlPV2dzQ0dMVjdCN0FUb3MtNTJjTlpvRkFyYklzMko0R2h6YjJoQk12SEY5RjRLQWNVcEw5SkVUWFlmeVAwRG5wUHBBLS1YZEpQNzROaXdoTFlfMGZOZDFQMG4?oc=5",
@@ -15690,14 +15870,50 @@
 "unconfirmed": false
 },
 {
-"id": "10b5800e20cd",
-"title": "UPSC NDA 1 2027 Registration Begins Dec 2, Exam Date",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Xd3RkRmlzYUNweXNpYnczWUE0aGtHQlowaVBheHBxV1EyOXZXQllWNE11ejRPd0RwTnFrTlJYSWZhdVV1RGZyQWItSHBXNFQ3V1JmdDQtMmdHYjlvQUw3am91bEk0UEl1M0haSG9rRHdFbWhuc0E5cl9qcVNiSGc?oc=5",
-"source": "PW",
+"id": "d191980468aa",
+"title": "Punjab Youth Congress protests over PPSC recruitment row",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUS1BaTM2RUkyaHFDTUJaM3Q4SUhFNjgxRUpWbThUQ2FjdTZZRENlNXM3Vmdrak42d0Y4R1ZDTEM1RHF1aU9lR2pmSlNReXNpV3lRa1lOeldGelFtSk8zUUNURWVpT180aWpqSTBxeGNnWmZ6TkM5Z08zOVFWMk11Q2hsRy1VNnhibVVjOTBzaXI3RmF6UnFjQWNxSUt1SUpK?oc=5",
+"source": "Inshorts",
+"exam": "ppsc-pcs",
+"kind": "notification",
+"date": "2026-11-24T07:34:19Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "6985e916dccc",
+"title": "UPSC NDA, NA 1 2027 applications from December 2; exam in April",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejNoa0FUcGNTUlA1c29xbEtIMVBGMzRhd1MtVlBsVWJHLWlmcTJ5SDBTRFowdWFsLVpFQzB5UXBrc253Z2tOVWFSZlp5eUdRWXAwOGdPaFNXYzlJZjlrR2E0TlNndlRoMk5Yd2lxM3NoYmR5Ymd3dTRvLTM4LU5WaTFqVFphQjhDTm90cDBtdWdSRDZkYU9uOXA1OVgwd29ZdmEtd09jWkprU0dMVnpkQVROWldCNEZ1SUlDQnlXS0ZkaC0zcHY3b2xQek9hbDlyUTVndU54MNIB3AFBVV95cUxONFkzTXhMdTF3bGlwTmRPT1ZQMGgtNk11V1Jhenk2UzVKUUxqZHpIcUs4MXQtTHJucTkxRm52ZHpaRUc3ODZ3cU9VUnVrajZTM2hvM0h6azUyMnNSQUNVYURzRlJMOXJMR0NVSkI0Y092WENadzhYUmRBaTFiZHhwZ25GXzFheVdvemw4OG8tYmxWcm5LVHdJVVYtcG5rWnc4YkczTllpSklqSS1peTRueW5KcnZXVnQ2cjRqSi1taGhOS2tpTktndWU2QlRYWTFNMWdMOFRMMFc1SUJJ?oc=5",
+"source": "Careers360",
 "exam": "upsc-nda",
-"kind": "exam-date",
+"kind": "notification",
 "date": "2026-11-23T08:00:00Z",
-"seen": "2026-12-22T15:06:18Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "550fd3f1e966",
+"title": "SSC CPO Syllabus 2026, Revised Paper 1 and 2 Exam Pattern",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15b3UyNTUzOVhjak5fdExBTkxKUnpuRlZTYzhDSnBZc3BBZk1EMnl3NGNkZGxTZzJvSEtrc0E1NmRzMUV0N2NFVnZVRWp2Z2dDMDlkSTZsWERRUQ?oc=5",
+"source": "Adda247",
+"exam": "ssc-cpo",
+"kind": "syllabus",
+"date": "2026-11-23T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
+"official": false,
+"unconfirmed": false
+},
+{
+"id": "aebb599525d5",
+"title": "SBI PO Interview Call Letter 2026 Out @sbi.bank.in, Download Phase 3 Admit Card",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lek44TENwUTFGb1Bya2hnSEtPZVpSTjZianhwQVluSVk5LXR4aGl0bFdKcGxxazBhTENzbklfWkxrX1FlSW9WeEtRdEptTVRkUTVTNzBfU0g5V1dYdkpYMEdjLVpnSm5xSm9mbEVoQzFrdjVw?oc=5",
+"source": "Bankersadda",
+"exam": "sbi-po",
+"kind": "admit-card",
+"date": "2026-11-23T08:00:00Z",
+"seen": "2026-12-22T20:48:32Z",
 "official": false,
 "unconfirmed": false
 },
